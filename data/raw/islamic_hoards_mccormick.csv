@@ -1,0 +1,334 @@
+myindex,Hoard Name,Date found,Latitude,Longitude,count,Dynasty,Material (nomisma id),Denomination,Ruler,Mint (certain),Mint (guess),Signature,Mint (Nomisma ID),AH start,AH end,Year AD start,Year AD end,Reference,ArabByz,FindNr,Viking Hoard,Viking Hoard Notes,Notes
+1,"Biebrich, Wiesbaden",1921,50.08459,8.2423,1,Umayyad,ar,dirham,,Ifriqiya,,,ifriqiyah,174,,790,791,A5,A,5,,McCormick says that patterns indicate most of the hoard comes from the southwest.,"Duplessy 1956, 124, no. 11."
+2,"Biebrich, Wiesbaden",1921,50.08459,8.2423,44,Carolingian,ar,denarius,,"Agen, Bourges, Dorestad, Laon, Lyons, Mainz, Melle, Pavia, Saint-Denis, “Sennes,” Toulouse, Tours, Vienne, and possibly, Ravenna",,,,,,794,812,A5,A,5,,,"Grierson and Blackburn1986, 237, and no. 735"
+3,"Biebrich, Wiesbaden",1921,50.08459,8.2423,3,Papal,ar,denarius,,Rome,,,rome,,,795,800,A5,A,5,,,"Grierson and Blackburn 1986, 638"
+4,"Contres, Loir-et-Cher",1863 or earlier,47.4186528,1.42852607,1,Spanish Umayyad,ar,dirham,,al-Andalus,,,al-andalus,161,,777,778,A11,A,11,,,de Longpérier 1863
+5,"Croydon (""Whitehorse"")",1862,51.3771438,-0.0958013,1,Abbasid,ar,dirham,Harun al Rashid,,,,,,,800,800,A13,A,13,1,McCormick reports Viking test marks on dirhams and Carolingian penny. Blunt-Dolley and Brooks and Graham-Campbell argue as well that this is a Viking hoard,
+6,"Croydon (""Whitehorse"")",1862,51.3771438,-0.0958013,1,Abbasid,ar,dirham,,,Madinat Balkh,,balkh,,,786,809,A13,A,13,1,,
+7,"Croydon (""Whitehorse"")",1862,51.3771438,-0.0958013,1,,ar,dirham,,,,,,,,842,847,A13,A,13,1,,"Blunt and Dolley 1959, 230–1"
+8,"Croydon (""Whitehorse"")",1862,51.3771438,-0.0958013,1,Byzantine,,,,,Italy,,,,,,,A13,A,13,1,,"Whitting 1961, 33; but see Blunt and Dolley 1959, 230."
+8,"Croydon (""Whitehorse"")",1862,51.3771438,-0.0958013,250,"Carolingian (7), Anglo-Saxon (175+)",ar,,,,,,,,,,,A13,A,13,1,,"Whitting 1961, 33; but see Blunt and Dolley 1959, 230."
+9,"Cuerdale, Lancashire",1840,53.7574866,-2.6291344,1,,ar,,,al-Andalus,,,al-andalus,256,,869,870,A14,A,14,1,"McCormick: ""According to Lowick, this mixture of [...] coins is characteristic of Scandinavian hoards.""",
+10,"Cuerdale, Lancashire",1840,53.7574866,-2.6291344,1,,ar,,,,Madinat al-Salam,,madinat_al-salam,156,,772,773,A14,A,14,1,,
+11,"Cuerdale, Lancashire",1840,53.7574866,-2.6291344,1,,ar,,al-Mansur?,,,,,,,754,775,A14,A,14,1,,
+12,"Cuerdale, Lancashire",1840,53.7574866,-2.6291344,1,,ar,,al Amin,,,,,,,803,813,A14,A,14,1,,
+13,"Cuerdale, Lancashire",1840,53.7574866,-2.6291344,1,,ar,,,Madinat al-Salam,,,madinat_al-salam,252,,866,867,A14,A,14,1,,
+14,"Cuerdale, Lancashire",1840,53.7574866,-2.6291344,1,,ar,,,Arminiyah,,,irminiyah_dwin,250,,,,A14,A,14,1,,
+15,"Cuerdale, Lancashire",1840,53.7574866,-2.6291344,2,,ar,,,Arminiyah/Bardhaah,,,barda,267,,880,881,A14,A,14,1,,
+16,"Cuerdale, Lancashire",1840,53.7574866,-2.6291344,1,,ar,,,Arminiyah,,,irminiyah_dwin,277,,890,891,A14,A,14,1,,
+17,"Cuerdale, Lancashire",1840,53.7574866,-2.6291344,1,,ar,,,Arminiyah,,,irminiyah_dwin,277,,890,891,A14,A,14,1,,
+18,"Cuerdale, Lancashire",1840,53.7574866,-2.6291344,1,,ar,,,Bardhaah,,,barda,267,277,880,891,A14,A,14,1,,
+19,"Cuerdale, Lancashire",1840,53.7574866,-2.6291344,1,,ar,,,,Arminiyah/Bardhaah,,barda,,,870,892,A14,A,14,1,,
+20,"Cuerdale, Lancashire",1840,53.7574866,-2.6291344,1,Abbasid,ar,,,Madinat al Salam,,,madinat_al-salam,282,,895,896,A14,A,14,1,,
+21,"Cuerdale, Lancashire",1840,53.7574866,-2.6291344,1,,ar,,,,,,,,,,,A14,A,14,1,,"""late 8th - early 9th century"""
+22,"Cuerdale, Lancashire",1840,53.7574866,-2.6291344,1,,ar,,,al Banjhir,,,panjshir,,,873,892,A14,A,14,1,,"al Banjhir is according to McCormick in the north slopes of the Hindu Kush, E. Afghanistan"
+23,"Cuerdale, Lancashire",1840,53.7574866,-2.6291344,14,,ar,,,Andarabah,,,andarabah,272,,,,A14,A,14,1,,mint also in Afghanistan
+24,"Douzens, Aude",before 1943,43.1857083,2.59555241,1,,ae,fals,,Africa,,,ifriqiyah,,,734,742,A16,A,16,,,"Lacam 1965, 71."
+25,"Eastbourne, Sussex",shortly before 1848,50.7706287,0.28694309,1,,au,dinar,Hisham,,,,,,,724,743,A18,A,18,1,,
+26,"Eastbourne, Sussex",shortly before 1849,50.7706287,0.28694309,1,,au,dinar?,,,,,,,,,,A18,A,18,1,,"Duplessy 1956, 121, no. 12"
+27,"Haithabu, Schleswig Holstein",1979-81,54.4988357,9.56873607,9,Abbasid,ar,dirham,,Baghdad,,,baghdad,192,,807,808,A20,A,20,1,"""appear typical for Baltic Islamic imports""",
+28,"Haithabu, Schleswig Holstein",1979-82,54.4988357,9.56873607,1,Abbasid,ar,dirham,,Baghdad,,,baghdad,188,,803,804,A20,A,20,1,,
+29,"Haithabu, Schleswig Holstein",1979-83,54.4988357,9.56873607,1,,ar,dirham,,,,,,,,805,815,A20,A,20,1,,
+30,"Haithabu, Schleswig Holstein",1979-83,54.4988357,9.56873607,1,,ar,dirham,,,,,,,,749,833,A20,A,20,1,,
+31,"Haithabu, Schleswig Holstein",1979-84,54.4988357,9.56873607,1,Samanid,ar,dirham,,al Shash,,,al-shash,281,,894,895,A20,A,20,1,,Hovén 1990
+32,"Haithabu, Schleswig Holstein",1979-84,54.4988357,9.56873607,1,Samanid,ar,dirham,,,,,,290,295,902,907,A20,A,20,1,,Hovén 1990
+33,"Hon, Norway",1834,59.7648384,9.90178212,3,"Roman, Byzantine",au,solidus,Valens,Thessalonica,,,thessalonica,,,364,378,A21,A,21,1,"While unclear whether the coins came from west or east, the coin jewellery (Scandinavian fashion, McCormick) as well as the late dinar from Marw indicate this being directly or indirectly the result of a Viking deposit.",
+34,"Hon, Norway",1834,59.7648384,9.90178212,3,"Roman, Byzantine",au,solidus,Constantine V,Syracuse,,,syracuse,,,751,775,A21,A,21,1,,
+35,"Hon, Norway",1834,59.7648384,9.90178212,3,"Roman, Byzantine",au,solidus,Michael III,Constantinople,,,qustantiniyah,,,843,856,A21,A,21,1,,
+36,"Hon, Norway",1834,59.7648384,9.90178212,1,Merovingian,au,solidus,imitation (Tiberius II),Marseille,,,massalia,,,582,602,A21,A,21,1,,
+37,"Hon, Norway",1834,59.7648384,9.90178212,1,Abbasid,au,dinar,,,Baghdad,,baghdad,152,,769,770,A21,A,21,1,,
+38,"Hon, Norway",1834,59.7648384,9.90178212,1,Abbasid,au,dinar,,,,,,162,,778,779,A21,A,21,1,,
+39,"Hon, Norway",1834,59.7648384,9.90178212,1,Abbasid,au,dinar,,Fustat,,,al-fustat,180,,796,797,A21,A,21,1,,"McCormick incorrectly lists AH 180 as 801/02, I use the AH date as reference"
+40,"Hon, Norway",1834,59.7648384,9.90178212,1,Abbasid,au,dinar,,Baghdad,,,baghdad,185,,801,802,A21,A,21,1,,
+41,"Hon, Norway",1834,59.7648384,9.90178212,1,Abbasid,au,dinar,,Baghdad,,,baghdad,186,,802,,A21,A,21,1,,
+42,"Hon, Norway",1834,59.7648384,9.90178212,1,Abbasid,au,dinar,,,Fustat,,al-fustat,189,,804,805,A21,A,21,1,,
+43,"Hon, Norway",1834,59.7648384,9.90178212,1,Abbasid,ar,dirham,,Baghdad,,,baghdad,191,,806,807,A21,A,21,1,,
+44,"Hon, Norway",1834,59.7648384,9.90178212,1,Abbasid,au,dinar,,,Fustat,,al-fustat,192,,807,809,A21,A,21,1,,
+45,"Hon, Norway",1834,59.7648384,9.90178212,1,Abbasid,au,dinar,,Baghdad,,,baghdad,206,,821,822,A21,A,21,1,,
+46,"Hon, Norway",1834,59.7648384,9.90178212,1,Abbasid,au,dinar,,Marw,,,marw,234,,848,849,A21,A,21,1,,
+47,"Hon, Norway",1834,59.7648384,9.90178212,2,Carolingian,au,solidus,,,Frisia,,frisia,,,814,840,A21,A,21,1,,
+48,"Hon, Norway",1834,59.7648384,9.90178212,1,Carolingian,ar,denarius,Louis the Pious,Arles,,,arles,,,814,822,A21,A,21,1,,
+49,"Hon, Norway",1834,59.7648384,9.90178212,1,Carolingian,ar,denarius,Lothar,,,,,,,817,822,A21,A,21,1,,
+50,"Hon, Norway",1834,59.7648384,9.90178212,1,Carolingian,ar,denarius,Pippin I or II of Aquitaine,,,,,,,838,852,A21,A,21,1,,
+51,"Hon, Norway",1834,59.7648384,9.90178212,1,,ar,denarius,Wulfred (arch bishop of Canterbury),,,,,,,810,810,A21,A,21,1,,Skaare 1966 and1988
+52,Ilanz,before 1966,46.7740941,9.20279259,1,Abbasid,ar,dirham,al Mahdi,al Abbasiya,,,al-abbasiyah,166,,782,783,A23,A,23,,,
+53,Ilanz,before 1967,46.7740941,9.20279259,1,Abbasid,ar,dirham,Harun al-Rashid,Ifriqiya,,,ifriqiyah,173,,789,790,A23,A,23,,,"Grierson 1953, 47"
+54.1,Ilanz,before 1969,46.7740941,9.20279259,30,Carolingian,au,tremissis,,milan,,,milano,,,,,A23,A,23,,,This hoard should be updated based on the information from the Carolingian hoards (Haertle/Coupland etc) and Bernareggi 1977
+54.2,Ilanz,before 1970,46.7740941,9.20279259,1,Carolingian,au,tremissis,,pavia,,,pavia,,,,,A23,A,23,,,
+54.3,Ilanz,before 1971,46.7740941,9.20279259,1,Carolingian,au,tremissis,,chur,,,chur,,,,,A23,A,23,,,
+54.4,Ilanz,before 1972,46.7740941,9.20279259,1,Carolingian,au,tremissis,,castelseprio,,,,,,,,A23,A,23,,,
+54.5,Ilanz,before 1973,46.7740941,9.20279259,1,Carolingian,au,tremissis,,lucca,,,luca,,,,,A23,A,23,,,
+54.6,Ilanz,before 1974,46.7740941,9.20279259,6,Carolingian,au,tremissis,,"Castelseprio, Chur, Bergamo,Lucca, Milan, and Pavia ",,,,,,,,A23,A,23,,,
+55.1,Ilanz,before 1975,46.7740941,9.20279259,10,Lombard,au,tremissis,,pavia,,,pavia,,,,,A23,A,23,,,
+55.2,Ilanz,before 1976,46.7740941,9.20279259,9,Lombard,au,tremissis,,milan,,,milano,,,,,A23,A,23,,,
+55.3,Ilanz,before 1977,46.7740941,9.20279259,9,Lombard,au,tremissis,,castelseprio,,,,,,,,A23,A,23,,,
+55.4,Ilanz,before 1978,46.7740941,9.20279259,22,Lombard,au,tremissis,,"issued at Castelseprio, Milan, Pavia, Pombia,Treviso, Vercelli, and Vicenza",,,,,,,,A23,A,23,,,
+56,Ilanz,before 1970,46.7740941,9.20279259,48,Carolingian,ar,denier,"Pippin III (9), Charlemagne (39)","Pippin III (9), Autramnus, Quentovic, Strasburg; and Charlemagne (39), including one (or two? cf. Grierson and Blackburn 1986, 210) ofCharlemagne’s reformed pennies, introduced c. 794, issued at Pavia (Völckers1965, 165, no. xxiv, 48; cf. Jecklin 1906, 63, no. 80); earlier denarii struck at “Ardis” (Arles?), Chartres, Dorestad, Lyons, Milan, and Mainz by Odalricus,Parma, and Rheims, by Rodlanus, monasterium sanctae Mariae, St. Martin (Tours), Treviso, ?Worms, and mintless pennies of northern Italy: Völckers 1965,160–5",,,,,,,,A23,A,23,,,see notes
+57,Ilanz,before 1971,46.7740941,9.20279259,2,,ar,denarius,King Offa of Mercia and 1 of King Egbert of Kent,,,,,,,,,A23,A,23,,,
+58,"Lagrasse, Aude",1845,43.0915036,2.61912074,1,Spanish Umayyad,ar,dirham,,Cordova,,,cordoba,191,,806,807,A24,A,24,,,"de Longpérier 1863, 216"
+59,"Muizen, Antwerp province",1906,51.0104952,4.51502517,1,Abbasid,ar,dirham,,Arminiyah,,,irminiyah_dwin,252,,866,867,A28,A,28,,,
+60,"Muizen, Antwerp province",1906,51.0104952,4.51502517,50,Carolingian,ar,denarius,Louis the Pious XR,,,,,,,822,840,A28,A,28,,,
+61,"Muizen, Antwerp province",1906,51.0104952,4.51502517,1,Carolingian,ar,denarius,"Lothar I, Rex Agustus (!)",Aachen,,,aachen,,,840,855,A28,A,28,,,"Dates not given, based on Coupland's ""Coinage of Lothar I"". Coupland attributes to the Palace mint (Aachen)"
+62,"Muizen, Antwerp province",1906,51.0104952,4.51502517,3,Carolingian,ar,obol,Peppin I or II of Aquitaine,,,,,,,814,852,A28,A,28,,,
+62.5,"Muizen, Antwerp province",1906,51.0104952,4.51502517,2,Carolingian,ar,obol,Peppin I or II of Aquitaine,Aquitaine,,,aquitaine,,,814,852,A28,A,28,,,
+63,"Muizen, Antwerp province",1906,51.0104952,4.51502517,2,Carolingian,ar,obol,Charles the Bald,Aquitaine,,,aquitaine,,,843,877,A28,A,28,,,
+64,"Muizen, Antwerp province",1906,51.0104952,4.51502517,14,Carolingian,ar,denarius,Charles the Bald XR,,,,,,,843,877,A28,A,28,,,
+65,"Muizen, Antwerp province",1906,51.0104952,4.51502517,2,Carolingian,ar,denarius,Charles the Bald,Quentovic,,,quentovic,,,843,877,A28,A,28,,,"Roosens 1950; Morrison and Grunthal1967, 353, doubt that the coins in question correspond to the hoard and reject the dirham as extraneous; contra: Grierson and Blackburn 1986, 216."
+66,Odoorn,1859/60,52.8502287,6.84721977,2,,ar,dirham,,,,,,,,846,861,A30,A,30,,,"Boeles 1915, 71–4; see also Duplessy 1956, 124, no. 14"
+67,Odoorn,1859/60,52.8502287,6.84721977,,Carolingian,,penny,,,,,,,,,,A30,A,30,,,"Boeles 1915, 71–4; see also Duplessy 1956, 124, no. 14"
+68,Petrovci,1891,45.2868984,18.9483024,1,Abbasid,au,dinar,Abul Abbas as Saffah,,,,,136,,753,754,A31,A,31,,,see also Bartzak (https://hrcak.srce.hr/file/39986)
+69,Petrovci,1891,45.2868984,18.9483024,1,Abbasid,au,dinar,al-Mahdi,,,,,163,,779,780,A31,A,31,,,
+70,Petrovci,1891,45.2868984,18.9483024,2,Abbasid,au,dinar,al-Mahdi,,,,,165,,781,782,A31,A,31,,,
+71,Petrovci,1891,45.2868984,18.9483024,1,Abbasid,au,dinar,al-Mahdi,,,,,166,,782,783,A31,A,31,,,
+72,Petrovci,1891,45.2868984,18.9483024,2,Abbasid,au,dinar,al-Mahdi,,,,,167,,783,784,A31,A,31,,,
+73,Petrovci,1891,45.2868984,18.9483024,2,Abbasid,au,dinar,al-Mahdi,,,,,168,,784,785,A31,A,31,,,
+74,Petrovci,1891,45.2868984,18.9483024,1,Abbasid,au,dinar,Harun al-Rashid,,,,,172,,788,789,A31,A,31,,,
+75,Petrovci,1891,45.2868984,18.9483024,1,Abbasid,au,dinar,al-Mahdi or al-Hadi,,,,,168,,784,785,A31,A,31,,,"Kovács 1989, 120–1n634a: Mirnik 1981, no. 360."
+76,Porto Torres,1922,40.8347407,8.40246189,1,Aghlabid,au,dinar,,,,,ifriqiyah,236,,850,851,A32,A,32,,,"Oman 1968, 116. Mint must be Ifriqiya or al-Abbasiya"
+77,Porto Torres,1922,40.8347407,8.40246189,1,Aghlabid,au,dinar,,,,,ifriqiyah,267,,880,881,A32,A,32,,,"Oman 1968, 116. Mint must be Ifriqiya or al-Abbasiya"
+78,Porto Torres,1922,40.8347407,8.40246189,1,Aghlabid,au,dinar,,,,,ifriqiyah,270,,883,884,A32,A,32,,,"Oman 1968, 116. Mint must be Ifriqiya or al-Abbasiya"
+79,Porto Torres,1922,40.8347407,8.40246189,17,Byzantine,au,solidus,Theophilus,Constantinople,,,qustantiniyah,,,831,842,A32,A,32,,,"DOC3: 425–8 and plate 22, 3d5. Fueg's corpus argues that there are 17, not 16, solidi of Theophilus (with Michael and Constantine, Class 3.H)"
+80.1,Porto Torres,1922,40.8347407,8.40246189,4,Byzantine,au,solidus,Basil I and Constantine (Fueg type 3.A),Constantinople,,,qustantiniyah,,,867,870,A32,A,32,,,DOC3: 487–9. Fueg 2007
+80.2,Porto Torres,1922,40.8347407,8.40246189,2,Byzantine,au,solidus,Basil I and Constantine  (Fueg type 3.B),Constantinople,,,qustantiniyah,,,870,871,A32,A,32,,,Fueg 2007
+80.3,Porto Torres,1922,40.8347407,8.40246189,15,Byzantine,au,solidus,Basil I and Constantine (Fueg type 3.C),Constantinople,,,qustantiniyah,,,871,886,A32,A,32,,,Fueg 2007
+81,Recica on Raki,1893,46.3220353,15.0402269,2,,ar,dirham,,al Abbasiyya,,,al-abbasiyah,171,,787,788,A33,A,33,,,"Müllner1894a; Mirnik 1981, no. 357; Kos 1988, 1: 511, no. 326 (with the exact name of thevillage in Slovenian; it is 4 km from Braslovće); Hahn 1990, 245"
+82,"Reno River, Bologna",1857,44.6370357,11.6905308,1,,au,dinar,,,,,,138,,755,756,A34,A,34,,,
+83,"Reno River, Bologna",1857,44.6370357,11.6905308,1,,au,dinar,,,,,,153,,770,,A34,A,34,,,
+84,"Reno River, Bologna",1857,44.6370357,11.6905308,1,,au,dinar,,,,,,154,,770,771,A34,A,34,,,
+85,"Reno River, Bologna",1857,44.6370357,11.6905308,1,,au,dinar,,,,,,157,,773,774,A34,A,34,,,
+86,"Reno River, Bologna",1857,44.6370357,11.6905308,1,,au,dinar,,,,,,166,,782,783,A34,A,34,,,
+87,"Reno River, Bologna",1857,44.6370357,11.6905308,1,Abbasid,au,dinar,,Egypt,,,misr,170,,786,787,A34,A,34,,,
+88,"Reno River, Bologna",1857,44.6370357,11.6905308,1,Abbasid,au,dinar,,Egypt,,,misr,172,,788,789,A34,A,34,,,
+89,"Reno River, Bologna",1857,44.6370357,11.6905308,1,Abbasid,au,dinar,,Egypt,,,misr,173,,789,790,A34,A,34,,,
+90,"Reno River, Bologna",1857,44.6370357,11.6905308,1,Umayyads of Spain,au,dinar,,"""Western Regions"" of Caliphate",,,cordoba,177,,793,794,A34,A,34,,,
+91,"Reno River, Bologna",1857,44.6370357,11.6905308,1,Umayyads of Spain,au,dinar,,"""Western Regions"" of Caliphate",,,cordoba,178,,794,795,A34,A,34,,,
+92,"Reno River, Bologna",1857,44.6370357,11.6905308,1,Umayyads of Spain,au,dinar,,"""Western Regions"" of Caliphate",,,cordoba,181,,797,798,A34,A,34,,,
+93,"Reno River, Bologna",1857,44.6370357,11.6905308,1,Umayyads of Spain,au,dinar,,"""Western Regions"" of Caliphate",,,cordoba,186,,802,,A34,A,34,,,
+94,"Reno River, Bologna",1857,44.6370357,11.6905308,1,,au,dinar,,,,,,189,,804,805,A34,A,34,,,
+95,"Reno River, Bologna",1857,44.6370357,11.6905308,1,,au,dinar,,,,,,191,,806,807,A34,A,34,,,
+96,"Reno River, Bologna",1857,44.6370357,11.6905308,1,,au,dinar,,"""Western Regions"" of Caliphate",,,cordoba,184,,800,801,A34,A,34,,,
+97.1,"Reno River, Bologna",1857,44.6370357,11.6905308,1,Byzantine,au,solidus,Constantine V with Leo III,Constantinople,,,qustantiniyah,,,742,745,A34,A,34,,,"Morigi Govi and Sassatelli 1984, 172–3, Fueg 2007"
+97.2,"Reno River, Bologna",1857,44.6370357,11.6905308,1,Byzantine,au,solidus,Constantine V,Constantinople,,,qustantiniyah,,,741,751,A34,A,34,,,"Morigi Govi and Sassatelli 1984, 172–3, Fueg 2008"
+97.3,"Reno River, Bologna",1857,44.6370357,11.6905308,22,Byzantine,au,solidus,Constantine V and Leo IV,Constantinople,,,qustantiniyah,,,750,775,A34,A,34,,,"Morigi Govi and Sassatelli 1984, 172–3, Fueg 2009"
+97.4,"Reno River, Bologna",1857,44.6370357,11.6905308,4,Byzantine,au,solidus,Leo IV and Constantine VI,Constantinople,,,qustantiniyah,,,776,778,A34,A,34,,,"Morigi Govi and Sassatelli 1984, 172–3, Fueg 2010"
+97.5,"Reno River, Bologna",1857,44.6370357,11.6905308,7,Byzantine,au,solidus,Constantine VI with Leo IV under Irene,Constantinople,,,qustantiniyah,,,780,787,A34,A,34,,,"Morigi Govi and Sassatelli 1984, 172–3, Fueg 2011"
+97.6,"Reno River, Bologna",1857,44.6370357,11.6905308,5,Byzantine,au,solidus,Constantine VI and Irene,Constantinople,,,qustantiniyah,,,787,793,A34,A,34,,,"Morigi Govi and Sassatelli 1984, 172–3, Fueg 2012"
+97.7,"Reno River, Bologna",1857,44.6370357,11.6905308,1,Byzantine,au,solidus,Irene,Constantinople,,,qustantiniyah,,,797,802,A34,A,34,,,"Morigi Govi and Sassatelli 1984, 172–3, Fueg 2013"
+97.8,"Reno River, Bologna",1857,44.6370357,11.6905308,2,Byzantine,au,solidus,Nicephorus I and Stauracius,Constantinople,,,qustantiniyah,,,803,811,A34,A,34,,,"Morigi Govi and Sassatelli 1984, 172–3, Fueg 2014"
+98,"Reno River, Bologna",1857,44.6370357,11.6905308,5,Beneventan,au,solidus,Arichis II,Benevento,,,beneventum,,,774,787,A34,A,34,,,"Grierson and Blackburn 1986, 575, no. 1096"
+99,"Reno River, Bologna",1857,44.6370357,11.6905308,1,Beneventan,au,tremissis,Arichis II,Benevento,,,beneventum,,,774,787,A34,A,34,,,"Brizzolara 1984, 164"
+100.1,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Harun al-Rashid,Ifriqiya,,,ifriqiyah,169,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+100.2,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Yazid ibn Hatim al-Muhallabi,al-Abbasiya,,,al-abbasiyah,172,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+100.3,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Yazid ibn Hatim al-Muhallabi,al-Abbasiya,,,al-abbasiyah,172,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+100.4,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Yazid ibn Hatim al-Muhallabi,Ifriqiya,,,ifriqiyah,172,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+100.5,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Nasr ibn Habib,Ifriqiya,,,ifriqiyah,174,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+100.6,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Nasr ibn Habib,Ifriqiya,,,ifriqiyah,175,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+100.7,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Nasr ibn Habib,Ifriqiya,,,ifriqiyah,175,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+100.8,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Nasr ibn Habib,Ifriqiya,,,ifriqiyah,175,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+100.9,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Nasr ibn Habib,Ifriqiya,,,ifriqiyah,176,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+101,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Nasr ibn Habib,Ifriqiya,,,ifriqiyah,176,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+101.1,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,al-Fadl abn Rawh al-Muhallabi,Ifriqiya,,,ifriqiyah,178,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+101.2,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Harthama ibn Ayan,Ifriqiya,,,ifriqiyah,180,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+101.3,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Harthama ibn Ayan,Ifriqiya,,,ifriqiyah,180,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+101.4,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Muhammad ibn Muqatil al-Akki,Ifriqiya,,,ifriqiyah,182,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+101.5,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Muhammad ibn Muqatil al-Akki,Ifriqiya,,,ifriqiyah,182,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+101.6,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Muhammad ibn Muqatil al-Akki,Ifriqiya,,,ifriqiyah,182,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+101.7,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Muhammad ibn Muqatil al-Akki,Ifriqiya,,,ifriqiyah,182,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+101.8,Steckborn,1830,47.6669889,8.98207969,1,Abbasid,ar,dirham,Muhammad ibn Muqatil al-Akki,Ifriqiya,,,ifriqiyah,183,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+101.9,Steckborn,1830,47.6669889,8.98207969,1,Idrisid,ar,dirham,Idris I,Tudgha,,,tudghah,174,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+102,Steckborn,1830,47.6669889,8.98207969,1,Idrisid,ar,dirham,Idris I,Tudgha,,,tudghah,174,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+102.1,Steckborn,1830,47.6669889,8.98207969,1,Imams of Tudgha,ar,dirham,Khalaf ibn al-Mada,Tudgha,,,tudghah,175,,,,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+102.2,Steckborn,1830,47.6669889,8.98207969,1,Carolingian,ar,Denarius,Charlemagne,Melle,,,melle,,,794,814,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+102.3,Steckborn,1830,47.6669889,8.98207969,1,Carolingian,ar,Denarius,Charlemagne,Milano,,,mediolanum,,,794,814,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+102.4,Steckborn,1830,47.6669889,8.98207969,1,Carolingian,ar,Denarius,Charlemagne,Pavia,,,pavia,,,794,814,A35,A,35,,,"updated based on Ilisch (2005, Der Steckborner Schatzfund...)"
+113,Ten Post,1991,53.2969866,6.73043893,1,,ae,fals,,"al-Andalus, Cordova",,,cordoba,108,,726,727,A36,A,36,,,"Van der Vin 1996, 68,no. 1070/22"
+114,Venice (San Lorenzo),1592,45.4371768,12.3454286,1,,au,dinar,,,,,,97,,715,716,A37,A,37,,,
+115,Venice (San Lorenzo),1592,45.4371768,12.3454286,1,,au,dinar,,,,,,143,,760,761,A37,A,37,,,"Asolati and Crisafulli 1994, 226, no. 9/31.1–3"
+116,Venice (San Toma),1934,45.4360058,12.3274109,1,,au,dinar,,,Baghdad/Marw,,baghdad,223,,837,838,A38,A,38,,,
+117,Venice (San Toma),1934,45.4360058,12.3274109,5,Byzantine,au,solidus,"Theophilus, Michael II and Constantine (830/1–840)",Constantinople,,,qustantiniyah,,,830,840,A38,A,38,,,
+118,Venice (San Toma),1934,45.4360058,12.3274109,1,Byzantine,au,solidus,"Theophilus, Michael II and Constantine (831–42)",Naples,,,,,,831,842,A38,A,38,,,"see Asolatiand Crisafulli 1994, 241, no. 9/39.1–8"
+119,Venice (St Mark's Square),1869,45.4340745,12.3383238,1,Abbasid,ar,dirham,,,,,,,,,,A39,A,39,,,"Chalon 1869; cf. Tiesenhausen 1873, p.(!) xlii, and Gorini 1985, 74"
+120,Venice (Torcello),1961,45.4968876,12.4140675,1,,ar,dirham,,,,,,,,800,820,A40,A,40,,,
+122,Venice (Torcello),1961,45.4968876,12.4140675,1,,ar,denarius,Charlemagne,Milan,,,mediolanum,,,793,812,A40,A,40,,,
+123,Völkermarkt-Lamprechtskogel,1990,46.69191,14.5854932,1,,ar,dirham,,al Abbasiya,,,al-abbasiyah,161,,777,778,A41,A,41,,,"Lavoix 1887, no. 707"
+124,Winchester,1964,51.0626074,-1.3168472,1,,ar,dirham,,Samarkand,,,samarqand,279,295,892,907,A42,A,42,1,,"Dolley and Blunt 1977, 138 and plate iv; see alsoHinton 1986, 19"
+125,"Aubusson, Creuse",1967,45.9527256,2.16733939,1,Byzantine,ae,follis,Michael III,,,,,,,842,867,B2,B,2,,,"see Desbordes et al. 1983,105n37; Morrisson 1998"
+126,"Aubusson, Creuse",1967,45.9527256,2.16733939,1,Byzantine,ae,follis,Basil I,,,,,,,867,886,B2,B,2,,,"see Desbordes et al. 1983,105n37; Morrisson 1999"
+127,"Biskupija, Crkvina",1892,44.0082807,16.2270653,6,Byzantine,au,solidus,,Syracuse,,,syracuse,,,760,775,B3,B,3,,,"See Werner 1979 and Delonga 1981, 211–13, nos. 15–20"
+128,"Cornus, Santa Caterina di Pitinnuri",1857,40.0867845,8.50033922,1,Byzantine,au,tremissis,Justinian II with Tiberius IV,,,,,,,705,711,B10,B,10,,,"Spano 1858b, 188; Roberti 1910,421n1; Taramelli 1915, 76n1; Mosser 1935, 22–3"
+129,"Couvin, Namur",before 1905,50.0506283,4.4953955,1,Byzantine,ae,follis,Constantine V,Constantinople,,,qustantiniyah,,,741,775,B11,B,11,,,"Maillieux 1905, 70; Lafaurie and Morrisson 1987, 81"
+130,Csanytelek-Sirohegy,1934,46.5867743,20.1057754,1,Byzantine,ae,follis,Leo VI,,,,,,,886,912,B12,B,12,,,"Kovács 1989, 23, no. 63"
+131,"Deta, Romania",before 1887,45.3970168,21.2256288,1,Byzantine,ae,,Leo VI,,,,,,,886,912,B13,B,13,,,"Kovács 1989, 25, no. 77"
+132,"Durres, Albania",various dates,41.3224148,19.456568,1,Byzantine,ae,follis,Theophilus,,Constantinople,,qustantiniyah,,,830,842,B14,B,14,,,"Spahiu 1979/80, 385, no. 247"
+133,"Durres, Albania",various dates,41.3224148,19.456568,1,Byzantine,ae,follis,"Basil I, Constantine and Leo VI",Constantinople,,,qustantiniyah,,,870,879,B14,B,14,,,"ibid., 386, no. 253; DOC3: 482–4."
+134,"Durres, Albania",various dates,41.3224148,19.456568,1,Byzantine,ae,follis,Basil I,Constantinople,,,qustantiniyah,,,879,881,B14,B,14,,,"Spahiu 1979/80, 386, no. 251; cf.DOC3: 482–4"
+135,"Durres, Albania",various dates,41.3224148,19.456568,3,Byzantine,ae,follis,Leo VI,Constantinople,,,qustantiniyah,,,886,912,B14,B,14,,,"Spahiu1979/80, 387, nos. 257–9."
+136,"Fehmarn, Schleswig-Holstein",1833?,54.4770487,11.133275,1,Byzantine,ae,dekanoummion,Justinian I,Ravenna,,,ravenna,,,562,563,B16,B,16,1,"""Fehmarn island is 95km east of Haithabu, off the Baltic coast.""",
+137,"Fehmarn, Schleswig-Holstein",1833?,54.4770487,11.133275,1,Byzantine,ae,follis,Heraclius,Sicily,,,siqilliyah,,,630,631,B16,B,16,1,,
+138,"Fehmarn, Schleswig-Holstein",1833?,54.4770487,11.133275,1,Byzantine,ae,follis,"Constans II with Constantine IV, Heraclius and Tiberius",Syracuse,,,syracuse,,,659,668,B16,B,16,1,,
+139,"Fehmarn, Schleswig-Holstein",1833?,54.4770487,11.133275,1,Byzantine,ae,follis,Constantine IV,Syracuse,,,syracuse,,,681,685,B16,B,16,1,,
+140,"Fehmarn, Schleswig-Holstein",1833?,54.4770487,11.133275,1,Byzantine,ae,follis,Michael II and Theophilus,Syracuse,,,syracuse,,,821,829,B16,B,16,1,,
+141,"Fehmarn, Schleswig-Holstein",1833?,54.4770487,11.133275,1,Byzantine,ae,follis,"Theophilus with Michael III and Constantine, 832–9",Sicily,,,siqilliyah,,,832,839,B16,B,16,1,,"Komnick1994, 82–3."
+142,"Haithabu, Schleswig Holstein",1907-40,54.4988357,9.56873607,1,Byzantine,au,solidus,"Theophilus, Michael II and Constantine",Constantinople,,,qustantiniyah,,,832,839,B21,B,21,1,,"Komnick 1994, 107, no. 4."
+143,"Haithabu, Schleswig Holstein",1907-41,54.4988357,9.56873607,1,Byzantine,ae,follis,Theophilus,Constantinople,,,qustantiniyah,,,839,842,B21,B,21,1,,"Shepard 1995a,48–55"
+144,"Haithabu, Schleswig Holstein",1907-42,54.4988357,9.56873607,1,Byzantine,ae,follis,Leo VI and Alexander,Constantinople,,,qustantiniyah,,,886,912,B21,B,21,1,,"Komnick 1994, 107, nos. 5–6, respectively. Cf. also A19"
+145,Hellmonsödt,many years before 1935,48.4327554,14.299601,1,Byzantine,ae,follis,Maurice (582-602),,,,,,,582,602,B22,B,22,,,
+146,Hellmonsödt,many years before 1936,48.4327554,14.299601,1,Byzantine,ae,follis,Constans II,,,,,,,641,668,B22,B,22,,,
+147,Hellmonsödt,many years before 1937,48.4327554,14.299601,1,Byzantine,ae,half follis,Constantine IV,,,,,,,668,685,B22,B,22,,,
+148,Hellmonsödt,many years before 1938,48.4327554,14.299601,1,Byzantine,ae,half follis,"Justinian II, 1st reign",,,,,,,685,895,B22,B,22,,,"see J. F. Kastner, Fundberichte aus Österreich1 (1930/4): 65; Hahn 1990, 242."
+149,"Hohnhorst, Celle, Niedersachsen",?,52.6544567,10.3268231,1,Byzantine,ae,half follis,Anastasius I,Constantinople,,,qustantiniyah,,,491,,B23,B,23,,,
+150,"Hohnhorst, Celle, Niedersachsen",?,52.6544567,10.3268231,1,,ae,follis,Maurice,Antioch,,,antiocheia_syria,,,594,595,B23,B,23,,,
+151,"Hohnhorst, Celle, Niedersachsen",?,52.6544567,10.3268231,1,Byzantine,ae,follis,Leo VI and Constantine VII,,,,,,,911,912,B23,B,23,,,"Berger 1988, 89, no. 5004/1–3. According to Grierson (DOC3: 508), there are no bronze coins of Leo VI with Constantine VII. Either Constantine has been misread for Alexander, or a coin of Leo III and Constantine V has been misidentified"
+152,jánoshalma-kisráta,1936,46.3251341,19.2942258,1,Byzantine,au,solidus,"Theophilus, Michael and Constantine",Constantinople,,,qustantiniyah,,,830,842,B24,B,24,,,"Kovács 1989, 33, no. 11"
+153,Leibnitzer Feld,before 1867,46.8037392,15.5827049,1,Byzantine,ae,follis,Leo VI,Constantinople,,,qustantiniyah,,,886,912,B26,B,26,,,"Pichler 1865–75, 2: 231; Hahn 1990, 24"
+154,Ludwigshafen-Maudach,1874,49.452642,8.37797803,1,Byzantine,au,solidus,Justinian II,,Constantinople,,qustantiniyah,,,685,711,B27,B,27,,,"see Chantraine 1965,332, no. 2206/28 (who assigns it to Constantinople); Lafaurie and Morrisson 1987,84, do not accept this mint attribution"
+155,Luni,19th c,44.0596368,10.00477,1,Byzantine,ae,follis,Leo III and Constantine V,Syracuse,,,syracuse,,,720,741,B28,B,28,,,
+156,Luni,19th c,44.0596368,10.00477,3,Byzantine,ae,follis,Michael II,Syracuse,,,syracuse,,,821,829,B28,B,28,,,
+157,Luni,19th c,44.0596368,10.00477,2,Byzantine,ae,follis,Theophilus,Syracuse,,,syracuse,,,829,842,B28,B,28,,,
+158,Luni,19th c,44.0596368,10.00477,1,Byzantine,ae,follis,Michael III and Theodora,Syracuse,,,syracuse,,,852,856,B28,B,28,,,"Bertino 1983, 299–300; cf.274; Morrisson 1998."
+159,Marseilles,1994,43.2999105,5.36897063,1,Byzantine,ae,follis,Constantine IV,Sicily,,,siqilliyah,,,681,685,B29,B,29,,,Morrisson 1998.
+160,Mikulcice,c. 1959,48.8174389,17.0509479,1,Byzantine,au,solidus,Michael III and Theodora,Constantinople,,,qustantiniyah,,,856,867,B30,B,30,,,
+161,Orshova,before 1908,44.7253395,22.3961447,1,Byzantine,au,solidus,Basil I,,,,,,,867,886,B33,B,33,,,"Kovács 1989, 51, nos. 260 and 263, respectively."
+162,Orshova,before 1909,44.7253395,22.3961447,1,Byzantine,ae,follis,Leo VI,,,,,,,886,912,B33,B,33,,,"Kovács 1989, 51, nos. 260 and 263, respectively."
+163,Osvetimany,1923/24,49.054454,17.250988,1,Byzantine,au,solidus,"Theophilus, Michael II, and Constantine (830–40)",Constantinople,,,qustantiniyah,,,830,840,B34,B,34,,,"DOC3: 425–8; illus trated in Hruby 1959, pl. 13"
+164,Ptuj,before 1868,46.4186411,15.8702295,1,Byzantine,ae,follis,Constantine V and Leo IV,Sicily,,,siqilliyah,,,751,775,B38,B,38,,,"Kos 1988, 2: 352, no.434/25/1211; Morrisson 1998."
+165,Ptuj,before 1869,46.4186411,15.8702295,1,Byzantine,ae,follis,Leo VI,Constantinople,,,qustantiniyah,,,886,912,B38,B,38,,,"Kos 1988, 2: 352, no. 434/25/1211; 20 see also Pichler 1865–75, 2: 230–1"
+166,"Ruinas, Ozieri",1990,39.907984,8.89673887,1,Byzantine,ae,dekanoummion,Tiberius II,Ravenna,,,ravenna,,,578,582,B41,B,41,,,
+167,"Ruinas, Ozieri",1990,39.907984,8.89673887,1,Byzantine,ae,dekanoummion,Heraclius,Catania,,,siqilliyah,,,610,641,B41,B,41,,,
+168,"Ruinas, Ozieri",1990,39.907984,8.89673887,1,Byzantine,ae,follis,Constans II,Syracuse,,,syracuse,,,641,668,B41,B,41,,,
+169,"Ruinas, Ozieri",1990,39.907984,8.89673887,9,Byzantine,ae,follis,Leo V,Syracuse,,,syracuse,,,813,820,B41,B,41,,,see Guido 1994; Morrisson 1998
+170,San Giovanni di Ossi,1907,40.0812299,8.85977575,3,Byzantine,au,tremissis,Tiberius III Apsimar,Sardinia,,,cagliari,,,698,705,B42,B,42,,,
+171,San Giovanni di Ossi,1907,40.0812299,8.85977575,2,Byzantine,au,tremissis,Justinian II with Tiberius,Sardinia,,,cagliari,,,705,711,B42,B,42,,,
+172,San Giovanni di Ossi,1907,40.0812299,8.85977575,1,Byzantine,au,tremissis,Leontius,Sardinia,,,cagliari,,,695,741,B42,B,42,,,"Dessì 1908, withDOC2: 44; cf.ibid., 617, n. to no. 11 and, on the last coin,DOC 3: 82n245."
+173,San Giovanni di Ossi,1907,40.0812299,8.85977575,13,Lombard,au,tremissis,Liutprand,,,,milano,,,713,744,B42,B,42,,,"Liutprand (713–44). On the Liutprand issue, see e.g.,Grierson and Blackburn 1986, 64, group 2. JB: Liutprand has issued tremisses at Milan, Vercelli, and Castel Seprio. I'm coing this as Milan, because the exact location is not of primary importance for us."
+174,Sant'Antioco,before 1907,39.0646027,8.45430297,1200,,au,,,,,,,,,,,B43,B,43,,,"Dessì 1907, 26n1; Roberti 1910, 421n1; Taramelli 1915, 77n1; Mosser 1935, 76."
+175,"""Sardinia 1""",1965,40.0330854,9.08809994,4,Byzantine,au,solidus,Tiberius (III?),,,,,,,698,705,B44,B,44,,,
+176,"""Sardinia 1""",1965,40.0330854,9.08809994,2,,au,tremissis,Tiberius?,,,,,,,,,B44,B,44,,,
+177,"""Sardinia 1""",1965,40.0330854,9.08809994,4,Lombard,au,tremissis,Liutprand,,,,milano,,,712,744,B44,B,44,,,"Morrisson 1979a, 23. JB: Milan, Vercelli, or Castel Seprio. I'm coding this as Milan, as most likely."
+178,"""Sardinia 2""",before 1976,40.0330854,9.08809994,1,Byzantine,ae,half follis,Maurice,Constantine (Numidia),,,,,,582,602,B45,B,45,,,
+179,"""Sardinia 2""",before 1977,40.0330854,9.08809994,2,Byzantine,ae,dekanoummion,Heraclius,Carthage,,,carthage,,,610,641,B45,B,45,,,
+180,"""Sardinia 2""",before 1978,40.0330854,9.08809994,1,Byzantine,ae,follis,Constans II,Carthage,,,carthage,,,643,647,B45,B,45,,,
+181,"""Sardinia 2""",before 1979,40.0330854,9.08809994,5,Byzantine,ae,half follis,Constans II,Carthage,,,carthage,,,643,647,B45,B,45,,,
+182,"""Sardinia 2""",before 1980,40.0330854,9.08809994,1,Byzantine,ae,dekanoummion,Constans II,Carthage,,,carthage,,,643,647,B45,B,45,,,
+183,"""Sardinia 2""",before 1981,40.0330854,9.08809994,5,Byzantine,ae,half follis,Constans II,Carthage,,,carthage,,,647,659,B45,B,45,,,
+184,"""Sardinia 2""",before 1982,40.0330854,9.08809994,1,Byzantine,ae,half follis,Constans II,Carthage,,,carthage,,,647,659,B45,B,45,,,
+185,"""Sardinia 2""",before 1983,40.0330854,9.08809994,1,Byzantine,ae,follis,Constans II,Carthage,,,carthage,,,659,668,B45,B,45,,,
+186,"""Sardinia 2""",before 1984,40.0330854,9.08809994,3,Byzantine,ae,half follis,Constans II,Carthage,,,carthage,,,659,668,B45,B,45,,,
+187,"""Sardinia 2""",before 1985,40.0330854,9.08809994,1,Byzantine,ae,follis,Constans II,Syracuse,,,syracuse,,,641,668,B45,B,45,,,
+188,"""Sardinia 2""",before 1986,40.0330854,9.08809994,1,Byzantine,ae,follis,Constans II,Syracuse,,,syracuse,,,647,650,B45,B,45,,,
+189,"""Sardinia 2""",before 1987,40.0330854,9.08809994,1,Byzantine,ae,half follis,Constans II,Rome,,,rome,,,659,668,B45,B,45,,,
+190,"""Sardinia 2""",before 1988,40.0330854,9.08809994,1,Byzantine,ae,half follis,Constantine IV,Constantinople,,,qustantiniyah,,,674,685,B45,B,45,,,
+191,"""Sardinia 2""",before 1989,40.0330854,9.08809994,1,Byzantine,ae,follis,Constantine IV,Carthage,,,carthage,,,668,673,B45,B,45,,,
+192,"""Sardinia 2""",before 1990,40.0330854,9.08809994,1,Byzantine,ae,follis,Constantine IV,Carthage,,,carthage,,,674,681,B45,B,45,,,
+193,"""Sardinia 2""",before 1991,40.0330854,9.08809994,3,Byzantine,ae,half follis,Constantine IV,Carthage,,,carthage,,,681,685,B45,B,45,,,
+194,"""Sardinia 2""",before 1992,40.0330854,9.08809994,1,Byzantine,ae,follis,Constantine IV,Syracuse,,,syracuse,,,668,674,B45,B,45,,,
+195,"""Sardinia 2""",before 1993,40.0330854,9.08809994,1,Byzantine,ae,half follis,Constantine IV,Rome,,,rome,,,674,681,B45,B,45,,,
+196,"""Sardinia 2""",before 1994,40.0330854,9.08809994,5,Byzantine,ae,half follis,"Justinian II, first reign",Sardinia,,,cagliari,,,685,695,B45,B,45,,,
+197,"""Sardinia 2""",before 1995,40.0330854,9.08809994,2,Byzantine,ae,half follis,"Justinian II, first reign",Sardinia,,,cagliari,,,685,695,B45,B,45,,,
+198,Settimo,1842,39.3000802,9.16503727,uncertain,,,,"Marcian (450–7), Tiberius II (578–82) or III (698-705), Phocas (602–10), and Heraclius (610–41).",,,,,,,,,B47,B,47,,,"Spano 1858a, 59; Taramelli 1915, 76n1 (see above); Mosser 1935, 79"
+199,Sneek,1843,53.0326578,5.65575913,1,Byzantine,ae,half follis,Constantine IV,,,,,,,668,684,B52,B,52,,,"see Lafaurie and Morrisson 1987, 89, who, without explaining why, question whether it is a coin, and assign it to Constantine IV; Bolin 1926, p. (22) 79d (Constantine V); Van der Vin 1992, 120, identifies the metal and denomination, but proposes an attribution to Constans II"
+200,Straden,before 1867,46.8080313,15.8692408,1,Byzantine,ae,follis,Leo VI,Syracuse,,,syracuse,,,813,820,B53,B,53,,,"Hahn 1990, 244; Blackburn 1993, 49, no. 24; Morrisson 1998; Pichler 1865–75, 2: 230"
+201,Streda nad Bodrogem,1885,48.3773727,21.76006,1,Byzantine,au,solidus,Basil I and Constantine,,,,,,,868,879,B54,B,54,,,"Ondrouch 1964, 170,no. 577; Kovács 1989, 20–1, no. 49"
+202,tiszaeszlár-bashalom-fenyvestábla,1958,48.0355477,21.4554127,1,Byzantine,au,solidus,"Theophilus, Michael II and Constantine",Constantinople,,,qustantiniyah,,,830,840,B55,B,55,,,"Kovács 1989, 69–70, no. 382"
+203,"Tombelle, Vigonovo",1946,45.3969055,11.9804316,3,Byzantine,ae,follis,Constantine,Syracuse,,,syracuse,,,751,755,B56,B,56,,,
+204,"Tombelle, Vigonovo",1946,45.3969055,11.9804316,1,Byzantine,ae,follis,Michael I,Syracuse,,,syracuse,,,811,,B56,B,56,,,"Asolati and Crisafulli 1993, 163–4, nos. 17/1.5–8."
+205,Trilj,1921,43.6184237,16.7235963,1,Byzantine,au,solidus,Constantine V and Leo IV,Syracuse,,,syracuse,,,760,775,B59,B,59,,,"Werner 1979, 228 and 232"
+206,Veliki Mun (alias Mlun),1963,43.6184237,16.7235963,1,Byzantine,au,tremissis,Constantine V,Ravenna,,,ravenna,,,741,775,B60,B,60,,,Marusˇicˇ1980; identification by Morrisson 1998
+207,"Venice, behind the church of San Pietro in Castello",1988,45.4345991,12.3595869,1,Byzantine,ae,follis,Leo III and Constantine V,Ravenna,,,ravenna,,,720,741,B61,B,61,,,"Asolatiand Crisafulli 1994, 235–8, 9/38 (3).4"
+208,"Verona, Cortile del Tribunale",1982,45.4431694,10.9987505,1,Byzantine,ae,follis,Justinian II,Syracuse,,,syracuse,,,692,711,B62,B,62,,,
+209,"Verona, Cortile del Tribunale",1982,45.4431694,10.9987505,1,Byzantine,ae,half follis,,,,,,,,692,711,B62,B,62,,,
+210,"Verona, Cortile del Tribunale",1982,45.4431694,10.9987505,1,Byzantine,ae,half follis,Leo III,Constantinople,,,qustantiniyah,,,732,735,B62,B,62,,,
+211,Wiener Neustadt,1951,47.8128028,16.2434407,1,Byzantine,ae,follis,"Constans II, Constantine IV, Heraclius and Tiberius",Sicily,,,siqilliyah,,,662,668,B66,B,66,,,
+212,Wiener Neustadt,1951,47.8128028,16.2434407,1,Byzantine,ae,follis,Leo V,Constantinople,,,qustantiniyah,,,813,820,B66,B,66,,,"B. Koch,Fundberichte aus Österreich, 5(1946–50): 235; Hahn 1990, 241"
+213,Zagorje ob Savi,1894,46.1339923,14.9949943,1,Roman Empire,ar,,Vespasian,,,,,,,69,79,B67,B,67,,,
+214,Zagorje ob Savi,1894,46.1339923,14.9949943,1,Roman Empire,ae,,Julia Mamaea,,,,,,,222,235,B67,B,67,,,
+215,Zagorje ob Savi,1894,46.1339923,14.9949943,1,Roman Empire,ae,,Gallienus,,,,,,,254,268,B67,B,67,,,
+216,Zagorje ob Savi,1894,46.1339923,14.9949943,1,Roman Empire,ae,,Constantius II,,,,,,,337,361,B67,B,67,,,
+217,Zagorje ob Savi,1894,46.1339923,14.9949943,1,Byzantine,ae,,"Basil I, Constantine, Leo IV",Constantinople,,,qustantiniyah,,,870,879,B67,B,67,,,
+218,Zellerndorf,1936,48.6957471,15.9560105,1,Byzantine,ae,follis,,Syracuse,,,syracuse,,,751,775,B68,B,68,,,"Hahn 1990, 242; cf. Morrisson 1998, also mentioned in: Fundberichte aus Österreich 2 (1936): 120"
+219,Zemiansky Vrbovok,1937,48.3324498,19.1418093,16,Byzantine,ar,miliaresion,Constans II,Constantinople,,,qustantiniyah,,,659,668,B69,B,69,,,
+220,Zemiansky Vrbovok,1937,48.3324498,19.1418093,1,Byzantine,ar,hexagram,Constans II and Constantine IV,,Constantinople,,qustantiniyah,,,659,668,B69,B,69,,,
+221,Zemiansky Vrbovok,1937,48.3324498,19.1418093,1,Byzantine,ar,hexagram,Constantine IV,Constantinople,,,qustantiniyah,,,674,681,B69,B,69,,,
+222,"Auenberg, Saarbrücken",,49.2355497,6.99090887,1,Umayyad,ae,fals,,Alexandria (Egypt),,,alexandreia_egypt,,,695,700,A1,A,1,,,"Franke 1978. ""Shortly after 695"""
+222,"Santueri, Mallorca",1999,39.43211559,3.187003463,1,Imams of Tudgha,ar,dirham,Khalaf ibn al-Mada,Tudgha,,,tudghah,176,,,,,,,,,Added from Ilisch (2005)
+223,"Auenberg, Saarbrücken",,49.2355497,6.99090887,1,,ae,follis,Helen Augusta,Trier,,,treveri,,,337,341,A1,A,1,,,Franke 1979
+224,"Autun, Saône-et-Loire",,46.9529113,4.29690568,1,Umayyad,au,dinar,,Damascus,,,dimashq,,,692,694,A2,A,2,,,"See Lavoix 1887, xiii–xiv and 8, no. 26; Duplessy 1956, 121, no. 1; Lafaurie and Morrisson1987, 67–8, with further bibliography"
+225,"Avignon, Vaucluse",,43.9469646,4.80750519,1,Umayyad (post-reform),ae,fals,,,,,,,,692,749,A3,A,3,,,Hennequin 1990
+226,Barcelona,,41.381211,2.17093502,1,Spanish Umayyad,ar,dirham,,al-Andalus,,,al-andalus,,,844,845,A4,A,4,,,
+227,"Bizanet, Aude",,43.16484,2.87121845,1,Umayyad,ar,dirham,,al Taymara,,,al-taymarah,95,,713,714,A6,A,6,,,"Lacam 1956, 108 and Figs. 9–10, and 1965, 71"
+228,"Bormes-les-Mimosas, Var",,43.1515803,6.34246785,1,Umayyad?,ae,fals,,,,,,,,,,A7,A,7,,,"Walker 1956, 220–1, nos. 708–11); Lacam 1965, 203–4, with pl. XXIA–B. For a 6th-C. wreck in the vicinity, see Table 20.1, ship 2"
+229,"Bormes-les-Mimosas, Var",,43.1515803,6.34246785,1,Umayyad?,ae,fals,,Egypt,,,misr,133,,750,751,A7,A,7,,,"Bates 1991, 49, no. 9. Identifications made or confirmed by Dr. Michael L. Bates; Lacam 1965, 203–4, with pl. XXIA–B. For a 6th-C. wreck in the vicinity, see Table 20.1, ship 2"
+230,"Cagliari, Sardinia",,39.2176947,9.11634851,3,Umayyad,ae,fals,,,,,,,,692,749,A8,A,8,,,
+231,"Cagliari, Sardinia",,39.2176947,9.11634851,2,Umayyad,ae,fals,,Baalbek,,,ba'albakk,,,692,749,A8,A,8,,,
+232,"Cagliari, Sardinia",,39.2176947,9.11634851,1,Umayyad,ae,fals,,,Baalbek,,ba'albakk,,,692,749,A8,A,8,,,
+233,"Cagliari, Sardinia",,39.2176947,9.11634851,1,Abbasid,ae,fals,,,,,,,,776,777,A8,A,8,,,
+234,"Cagliari, Sardinia",,39.2176947,9.11634851,1,Abbasid,ar,dirham,,al Abbasiyya,,,al-abbasiyah,162,166,778,783,A8,A,8,,,
+235,"Cagliari, Sardinia",,39.2176947,9.11634851,2,Abbasid,ar,dirham,,al Abbasiyya,,,al-abbasiyah,,,774,787,A8,A,8,,,
+235.5,"Cagliari, Sardinia",,39.2176947,9.11634851,1,,au,dinar,Al Mansur,,,,,147,,764,,A8,A,8,,,"Not recorded by McCormick, added based on Saccocchi's article in the 2005 Simposio book. No mint given."
+236,"Chateau-Roussillon, Perpignan",,42.710604,2.94696582,2,,ar,dirham,,,,,,,,,,A9,A,9,,,"Colson 1854, 40n1; Duplessy 1956, no. 2; Richard and Claustres 1980,124n116–17"
+236,"Chateau-Roussillon, Perpignan",,42.710604,2.94696582,1,,ae,fals,,,,,,,,,,A9,A,9,,,"Colson 1854, 40n1; Duplessy 1956, no. 2; Richard and Claustres 1980,124n116–17"
+237,"Chateau-Roussillon, Perpignan",,42.710604,2.94696582,1,,au,dinar,,Africa,,,ifriqiyah,,,715,716,A9,A,9,,,"Colson 1854, 40n1 and pl. I.5; Duplessy1956, no. 2; Richard and Claustres 1980, 124, with n115."
+238,"Chateau-Roussillon, Perpignan",,42.710604,2.94696582,1,,ae,fals,,al-Andalus,,,al-andalus,,,711,756,A9,A,9,,,"Massot 1912, 192, no. 148; Richard and Claustres 1980, 124, with Miles 1950,127–8, no. 28"
+239,"Chateau-Roussillon, Perpignan",,42.710604,2.94696582,4,,ae,fals,,al-Andalus,,,al-andalus,,,,,A9,A,9,,,"Richard and Claustres1980, 124; cf. Massot 1912, 192, nos. 149–52"
+240,"Chateau-Roussillon, Perpignan",,42.710604,2.94696582,1,,ar,dirham,,al-Andalus,,,al-andalus,196,,811,812,A9,A,9,,,"Richard and Claustres 1980, 124 with n118"
+241,"Chateau-Roussillon, Perpignan",,42.710604,2.94696582,1,,au,dinar,,,,,,205,,820,821,A9,A,9,,,"Colson 1854, 40n1 (a.h.“155”) and pl. I, no. 6; Duplessy 1956, 131, no. 2; Richardand Claustres 1980, 123n114 (with iden tifi ca tion by R. Curiel)"
+242,"Chaunay, Vienne",,46.2069213,0.16442649,1,Spanish Umayyad,au,dinar,,al-Andalus,,,al-andalus,164,,780,781,A10,A,10,,,Thouvenin 1931
+243,"""Crèze"" (i.e. Grèzes?), Aude",,43.2103622,2.29251688,1,Umayyad,au,dinar,,Istakhr,,,istakhr,96,,714,715,A12,A,12,,,"Lacam 1965, 7"
+244,"Domburg, Walcheren",,51.5634846,3.49716868,1,Abbasid,ar,dirham,,"Dvin, Armenia",,,irminiyah_dwin,252,,866,,A15,A,15,,,"De Man 1899, 51; and1907, 289"
+245,"Domburg, Walcheren",,51.5634846,3.49716868,1,Abbasid,ar,dirham,,Isfahan,,,isbahan,205,,820,821,A15,A,15,,,"De Man 1899, 170–1; 1907, 28"
+246,"Douzens, Aude",,43.1857524,2.59764176,1,,ae,fals,,Africa,,,ifriqiyah,97,,715,716,A16,A,16,,,
+247,"Draguignan, Var",,43.5377083,6.46365397,1,,ae,fals,al-Qasim b. Ubayd Allah,Egypt,,,misr,,,,,A17,A,17,,,"Lane-Poole 1901, 47–8; Bates1991, 48, no. 5"
+248,Futog (Futtak),,45.2405056,19.7128177,1,,au,dinar,,,,,,89,,707,708,A19,A,19,,,"Kovács 1989, 121n63"
+249,"Hyères, Var",,43.1189313,6.12888858,1,,ae,fals,,,Ifriqiya,,ifriqiyah,,,787,805,A22,A,22,,,see McCormick for specific references (explanation at the end of A23)
+250,"Hyères, Var",,43.1189313,6.12888858,1,,ae,fals,,,Egypt?,,misr,,,700,720,A22,A,22,,,"Lacam 1965, 204 with Pl. XXIC–D; see McCormick for specific references (explanation at the end of A23) (""beginning of eighth c."")"
+251,"Marseillette, Aude",,43.205332,2.53989847,1,Spanish Umayyad,ar,dirham,,al Andalus,,,al-andalus,191,,806,807,A25,A,25,,,"Lacam 1965, 72."
+252,Moudon,,46.6690291,6.79658568,1,Spanish Umayyad,ar,dirham,,al Abbasiyya,,,al-abbasiyah,170,,786,787,A26,A,26,,,"See Soret 1855;Duplessy 1956, 123, no. 9"
+253,"Münchberg, Franconia (mod. Bavaria)",,50.1897077,11.78829,1,,ar,dirham,,,,,,170,,786,787,A27,A,27,,,"Blackburn 1993,49, no. 17."
+254,"Narbonne, Aude",,43.1868868,3.00424202,3,Umayyad,ae,fals,,,,,,,,,,A29,A,29,,,"Lacam 1956, 108 and Figure 9–10; cf. Lacam 1965, 71–2"
+255,Asolo,,45.7893475,11.9095487,1,Byzantine,ae,follis,Leo VI,,,,,,,886,912,B1,B,1,,,"Bernardelliet al. 1995, 88, no. 2/27.12"
+256,Bosnia,,44.4333682,18.1681111,1,Byzantine,au,solidus,Theophilus,Constantinople,,,qustantiniyah,,,830,840,B4,B,4,,,"Marović 1953, 214; DOC 3: 426–7; Vego 1952"
+257,Budapest-Csepel,,47.4284844,19.0696742,1,Byzantine,ae,follis,Leo VI,,,,,,,886,912,B5,B,5,,,"Kovács 1989, 22, no. 55"
+258,Carnuntum (mod. Petronell),,48.113014,16.8609731,3,Byzantine,ae,follis,Leo VI,Constantinople,,,qustantiniyah,,,886,912,B6,B,6,,,"Hahn 1976a,166, no. 9470 and 194, no. 10732; Fundberichte aus Österreich 12 (1973): 202; Hahn1990, 240"
+259,Celje,,46.2372307,15.2666153,1,Byzantine,ar,follis,Constantine V,Constantinople,,,qustantiniyah,,,751,769,B7,B,7,,,"Kos 1988, 2: 58, nos. 340/1/1549–51, respectively"
+260,Celje,,46.2372307,15.2666153,1,Byzantine,ar,follis,Nicephorus,Constantinople,,,qustantiniyah,,,802,811,B7,B,7,,,"Kos 1988, 2: 58, nos. 340/1/1549–51, respectively"
+261,Celje,,46.2372307,15.2666153,1,Byzantine,ar,follis,Theophilus,Constantinople,,,qustantiniyah,,,830,842,B7,B,7,,,"Kos 1988, 2: 58, nos. 340/1/1549–51, respectively"
+262,Cittanova,,45.6381045,12.6574008,1,Byzantine,au,solidus,Leo III and Constantine V,Constantinople,,,qustantiniyah,,,732,737,B8,B,8,,,"Asolati and Crisafulli 1994, 33, no. 1/3.1"
+263,Colombier,,46.9664821,6.86319668,1,Byzantine,au,solidus,Constantine IV,Italy,,,,,,668,685,B9,B,9,,,"Lafaurie and Morrisson 1987, 86"
+264,"Eringerfeld, Westphalia",,51.5868163,8.46758342,1,Byzantine,au,solidus,Michael III,,,,,,,852,870,B15,B,15,,,"Kennepohl 1949, 16, no. 4; correctiden tifi ca tion by P. Berghaus reported by Hatz and Linder Welin 1968,12n47. ""After 852"""
+265,Füle,,47.0532666,18.2474058,1,Byzantine,,,"Theophilus, Michael and Constantine",,,,,,,830,842,B17,B,17,,,"Kovács 1989, 28, no. 87"
+266,Fusina,,45.4196987,12.2565974,1,Byzantine,ae,follis,Nicephorus I,Syracuse,,,syracuse,,,802,811,B18,B,18,,,"Asolati and Crisafulli 1994, 201, 9/14/112"
+267,Gleicherwiesen,,50.3624692,10.6342497,1,Byzantine,ae,follis,Constantine IV,Carthage,,,carthage,,,668,673,B19,B,19,,,DOC 2: 520–1
+268,"Graulhet, Tarn",,43.7610681,1.98785893,1,Byzantine,ae,follis,Leo VI,,,,,,,886,912,B20,B,20,,,"Rossignol1899, 30–1, no. 1; Lafaurie and Morrisson 1987, 69, with corrected identification of the earlier coin."
+269,"Keidenzell, Franconia",,49.467225,10.776474,1,Byzantine,ae,follis,Theophilus,Constantinople,,,qustantiniyah,,,829,842,B25,B,25,,,"Kellner 1963, 76, no. 5050; Hatz and Linder Welin 1968, 12."
+270,"Nida (Roman), Heddernheim, Hessia",,50.1544183,8.63727254,1,Byzantine,au,semissis,Constantine IV,Syracuse,,,syracuse,,,668,685,B31,B,31,,,"Morrisson 1998, Schubert 1989, no. 2270c, 23, p. 250 and 251n."
+271,Nijmegen,,51.8461808,5.86448099,1,Byzantine,au,solidus,"Constantine IV, Heraclius and Tiberius",,,,,,,668,681,B32,B,32,,,"see Lafaurie and Morrisson 1987, 82; some doubt exists about this find"
+272,pálmonostora,,46.627603,19.9424965,1,Byzantine,au,solidus,"Theophilus, Michael II, and Constantine (830–40)",Constantinople,,,qustantiniyah,,,830,840,B35,B,35,,,"DOC 3: 426–7, 3d"
+273,Pazmand,,47.2851636,18.6544762,1,Byzantine,ae,follis,Leo V,,,,,,,813,820,B36,B,36,,,"Kovács 1989, 52, no. 26"
+274,Porec,,45.2273032,13.5950348,1,Byzantine,au,tremissis,Philippicus,,Syracuse or Ravenna,,syracuse,,,711,713,B37,B,37,,,"DOC2: 672, no. 18; Gorini 1974, 145. Syracuse perhaps more likely."
+275,"Pula, Domus de Maria, and Teulada",,39.0123923,9.0013755,1,Byzantine,ae,follis,Constantine IV,Carthage,,,carthage,,,668,685,B39,B,39,,,
+276,"Pula, Domus de Maria, and Teulada",,39.0123923,9.0013755,4,Byzantine,ae,follis,Leo V and Constantine,Syracuse,,,syracuse,,,813,820,B39,B,39,,,"Biamonti 1996, 244–5,nos. 70–4; Morrisson 1998."
+277,Recanati,,43.4030759,13.5488521,2,Byzantine,au,semissis,Constantine IV,Constantinople,,,qustantiniyah,,,668,669,B40,B,40,,,"Callegher 1996, nos.82–96, 38–40 and plates, pp. 22–3; Morrisson 1998"
+278,Recanati,,43.4030759,13.5488521,1,Byzantine,ae,half follis,Constantine IV,Rome,,,rome,,,674,685,B40,B,40,,,"Callegher 1996, nos.82–96, 38–40 and plates, pp. 22–3; Morrisson 1998"
+279,Recanati,,43.4030759,13.5488521,1,Byzantine,ae,follis,Anastasius II,Ravenna,,,ravenna,,,713,715,B40,B,40,,,"Callegher 1996, nos.82–96, 38–40 and plates, pp. 22–3; Morrisson 1998"
+280,Recanati,,43.4030759,13.5488521,1,Byzantine,au,semissis,Leo III,Constantinople,,,qustantiniyah,,,720,732,B40,B,40,,,"Callegher 1996, nos.82–96, 38–40 and plates, pp. 22–3; Morrisson 1998"
+281,Recanati,,43.4030759,13.5488521,1,Byzantine,au,tremissis,Constantine V,Ravenna,,,ravenna,,,744,750,B40,B,40,,,"Callegher 1996, nos.82–96, 38–40 and plates, pp. 22–3; Morrisson 1998"
+282,Recanati,,43.4030759,13.5488521,2,Byzantine,ae,follis,Constantine V,Syracuse,,,syracuse,,,751,775,B40,B,40,,,"Callegher 1996, nos.82–96, 38–40 and plates, pp. 22–3; Morrisson 1998"
+283,Recanati,,43.4030759,13.5488521,1,Byzantine,ae,follis,Theophilus,Constantinople,,,qustantiniyah,,,828,831,B40,B,40,,,"Callegher 1996, nos.82–96, 38–40 and plates, pp. 22–3; Morrisson 1998"
+284,Recanati,,43.4030759,13.5488521,1,Byzantine,ae,follis,Theophilus,Syracuse,,,syracuse,,,830,842,B40,B,40,,,"Callegher 1996, nos.82–96, 38–40 and plates, pp. 22–3; Morrisson 1998"
+285,Recanati,,43.4030759,13.5488521,1,Byzantine,ae,follis (?),Michael III,Syracuse,,,syracuse,,,842,867,B40,B,40,,,"Callegher 1996, nos.82–96, 38–40 and plates, pp. 22–3; Morrisson 1998"
+286,Recanati,,43.4030759,13.5488521,4,Byzantine,ae,follis,Leo VI,Constantinople,,,qustantiniyah,,,886,912,B40,B,40,,,"Callegher 1996, nos.82–96, 38–40 and plates, pp. 22–3; Morrisson 1998"
+287,"Schwaan, Mecklenburg-Vorpommern",,53.9396855,12.1074623,1,Byzantine,au,solidus,Constantine V and Leo IV,Sicily,,,siqilliyah,,,741,775,B46,B,46,,,"Laser 1980, 55–6; Laser andStribrny 1997, 228, no. 2001; Morrisson 1998"
+288,Shales Konispol,,39.7138025,20.161251,1,Byzantine,ae,follis,Nicephorus,Constantinople,,,qustantiniyah,,,802,803,B48,B,48,,,"Spahiu 1979/80, 385, no. 244."
+289,Sirmium (mod. Sremska Mitrovica),,44.9661806,19.6059521,1,Byzantine,ae,follis,Michael II and Theophilus,Constantinople,,,qustantiniyah,,,821,829,B49,B,49,,,"Both from Popović 1978a, 185, nos. 50 and 51, respectively."
+290,Sirmium (mod. Sremska Mitrovica),,44.9661806,19.6059521,1,Byzantine,ae,follis,Leo VI,Constantinople,,,qustantiniyah,,,886,912,B49,B,49,,,"Both from Popović 1978a, 185, nos. 50 and 51, respectively."
+291,Skopje,,41.9960474,21.4330792,1,Byzantine,au,solidus,Theophilus,Constantinople,,,qustantiniyah,,,830,840,B50,B,50,,,"See Grbić 1929, 57; on the local provenance, 51; cf.Metcalf 1979, 32 with n21"
+292,Smokovac (mod Knina),,44.0401222,16.1956025,1,Byzantine,au,solidus,Basil I and Constantine,Constantinople,,,qustantiniyah,,,868,879,B51,B,51,,,"Delonga 1981, 217, no. 37"
+293,"""Transylvania""",,46.7441905,23.6265489,1,Byzantine,au,solidus,Basil I,,,,,,,867,886,B57,B,57,,,"Kovács 1989, 82, no. 867"
+294,Trebinje,,42.7099322,18.3474253,1,Byzantine,au,,Theophilus,,,,,,,,,B58,B,58,,,"Metcalf 1979, 32, 2.1"
+295,Vore,,41.3934867,19.6561718,1,Byzantine,ae,follis,Basil I and Constantine,Constantinople,,,qustantiniyah,,,868,870,B63,B,63,,,"Spahiu 1979/80, 386,no. 252"
+296,Vore,,41.3934867,19.6561718,2,Byzantine,ae,follis,Leo VI,Constantinople,,,qustantiniyah,,,886,912,B63,B,63,,,"Spahiu 1979/80, 387, no. 261 and 388, no.273."
+297,Wagna,,46.7666411,15.5512578,1,Byzantine,ae,follis,Leo VI,Constantinople,,,qustantiniyah,,,886,912,B64,B,64,,,"Pichler 1865–75, 2: 231; Hahn 1990, 244"
+298,"Westerham, Kent",,51.2671102,0.07091963,1,Byzantine,au,solidus,Leo III,Syracuse,,,syracuse,,,717,741,B65,B,65,1,,"Whitting 1961, 28; Rigold 1975, 666, no. 25;Lafaurie and Morrisson 1987, 94"
+299,Crotone,,39.08063667,17.12728667,1,Aghlabid,ar,1/2 dirham,Muhammad I,Siqilliya,,,siqilliyah,226,242,841,856,,,,,,"Exact date unknown, from Saccocci article in Simposio book (citing Arslan, Saggio, n. 0290)."
+Notes:,,,,,,,,,,,,,,,,,,,,,,,
+"We code Nomisma ID's in an approximate way, e.g. also using Siqilliyah for the Byzantine mint of Sicily or for Catania, Qustantiniyah for Constantinople, etc.",,,,,,,,,,,,,,,,,,,,,,,

@@ -1,0 +1,189 @@
+source,source_row,hoard,lat,lon,coins,dynasty,metal,mint_id,mint_named,note,ah0,ah1,ce0,ce1,dated,ce,phase,mint,grade,place_quality
+near_east,90,Sinaw,22.50114,58.0301,1.0,Umayyad,ar,sijistan,,,92.0,92.0,,,True,711.0,Umayyad,Sijistan,B,town or site
+near_east,358,Sinaw,22.50114,58.0301,1.0,Abbasid,ar,zaranj,Madīna Zaranj,,179.0,179.0,,,True,795.0,Early Abbasid,Zaranj,A,town or site
+near_east,359,Sinaw,22.50114,58.0301,1.0,Abbasid,ar,zaranj,Madīna Zaranj,,181.0,181.0,,,True,797.0,Early Abbasid,Zaranj,A,town or site
+near_east,360,Sinaw,22.50114,58.0301,1.0,Abbasid,ar,zaranj,Madīna Zaranj,,182.0,182.0,,,True,798.0,Early Abbasid,Zaranj,A,town or site
+near_east,361,Sinaw,22.50114,58.0301,1.0,Abbasid,ar,zaranj,Madīna Zaranj,,183.0,183.0,,,True,799.0,Early Abbasid,Zaranj,A,town or site
+near_east,362,Sinaw,22.50114,58.0301,1.0,Abbasid,ar,zaranj,Madīna Zaranj,,183.0,183.0,,,True,799.0,Early Abbasid,Zaranj,A,town or site
+near_east,363,Sinaw,22.50114,58.0301,1.0,Abbasid,ar,zaranj,Madīna Zaranj,,184.0,184.0,,,True,800.0,Early Abbasid,Zaranj,A,town or site
+near_east,364,Sinaw,22.50114,58.0301,1.0,Abbasid,ar,zaranj,Madīna Zaranj,,185.0,185.0,,,True,801.0,Early Abbasid,Zaranj,A,town or site
+near_east,365,Sinaw,22.50114,58.0301,1.0,Abbasid,ar,zaranj,Madīna Zaranj,,186.0,186.0,,,True,802.0,Early Abbasid,Zaranj,A,town or site
+near_east,366,Sinaw,22.50114,58.0301,1.0,Abbasid,ar,zaranj,Madīna Zaranj,,187.0,187.0,,,True,803.0,Early Abbasid,Zaranj,A,town or site
+near_east,367,Sinaw,22.50114,58.0301,2.0,Abbasid,ar,zaranj,Madīna Zaranj,,188.0,188.0,,,True,804.0,Early Abbasid,Zaranj,A,town or site
+near_east,368,Sinaw,22.50114,58.0301,2.0,Abbasid,ar,zaranj,Madīna Zaranj,,189.0,189.0,,,True,805.0,Early Abbasid,Zaranj,A,town or site
+near_east,369,Sinaw,22.50114,58.0301,1.0,Abbasid,ar,zaranj,Madīna Zaranj,,190.0,190.0,,,True,806.0,Early Abbasid,Zaranj,A,town or site
+near_east,370,Sinaw,22.50114,58.0301,1.0,Abbasid,ar,zaranj,Madīna Zaranj,,190.0,190.0,,,True,806.0,Early Abbasid,Zaranj,A,town or site
+near_east,371,Sinaw,22.50114,58.0301,2.0,Abbasid,ar,zaranj,Madīna Zaranj,,192.0,192.0,,,True,808.0,Early Abbasid,Zaranj,A,town or site
+near_east,475,Sinaw,22.50114,58.0301,1.0,Abbasid,ar,zaranj,Madina Zaranj,,196.0,196.0,,,True,812.0,Early Abbasid,Zaranj,A,town or site
+near_east,476,Sinaw,22.50114,58.0301,1.0,Abbasid,ar,zaranj,Madina Zaranj,,202.0,202.0,,,True,818.0,Early Abbasid,Zaranj,A,town or site
+near_east,477,Sinaw,22.50114,58.0301,2.0,Abbasid,ar,zaranj,Madina Zaranj,,205.0,205.0,,,True,820.0,Early Abbasid,Zaranj,A,town or site
+near_east,478,Sinaw,22.50114,58.0301,1.0,Abbasid,ar,zaranj,Madina Zaranj,,209.0,209.0,,,True,824.0,Early Abbasid,Zaranj,A,town or site
+near_east,479,Sinaw,22.50114,58.0301,1.0,Abbasid,ar,zaranj,Madina Zaranj,,210.0,210.0,,,True,825.0,Early Abbasid,Zaranj,A,town or site
+near_east,480,Sinaw,22.50114,58.0301,1.0,Abbasid,ar,zaranj,Madina Zaranj,,210.0,210.0,,,True,825.0,Early Abbasid,Zaranj,A,town or site
+near_east,627,Kufa,32.05114,44.44017,1.0,Abbasid,ar,zaranj,,,179.0,179.0,795.0,796.0,True,795.0,Early Abbasid,Zaranj,B,town or site
+near_east,628,Kufa,32.05114,44.44017,2.0,Abbasid,ar,zaranj,,"count: coded as one coin by Noonan, see spreadsheet",186.0,186.0,802.0,803.0,True,802.0,Early Abbasid,Zaranj,B,town or site
+near_east,630,Kufa,32.05114,44.44017,1.0,Abbasid,ar,sijistan,,,172.0,172.0,788.0,789.0,True,788.0,Early Abbasid,Sijistan,B,town or site
+near_east,1278,Gazira,36.0,42.0,2.0,Abbasid,ar,sijistan,Sigistan,,167.0,167.0,,,True,784.0,Early Abbasid,Sijistan,A,region only
+near_east,1354,Gazira,36.0,42.0,1.0,Abbasid,ar,madinat_zaranj,Madinat Zaranj,,179.0,179.0,,,True,795.0,Early Abbasid,Zaranj,A,region only
+near_east,1355,Gazira,36.0,42.0,1.0,Abbasid,ar,madinat_zaranj,Madinat Zaranj,,180.0,180.0,,,True,796.0,Early Abbasid,Zaranj,A,region only
+near_east,1356,Gazira,36.0,42.0,3.0,Abbasid,ar,madinat_zaranj,Madinat Zaranj,,181.0,181.0,,,True,797.0,Early Abbasid,Zaranj,A,region only
+near_east,1357,Gazira,36.0,42.0,2.0,Abbasid,ar,madinat_zaranj,Madinat Zaranj,,182.0,182.0,,,True,798.0,Early Abbasid,Zaranj,A,region only
+near_east,1358,Gazira,36.0,42.0,2.0,Abbasid,ar,madinat_zaranj,Madinat Zaranj,,185.0,185.0,,,True,801.0,Early Abbasid,Zaranj,A,region only
+near_east,1359,Gazira,36.0,42.0,3.0,Abbasid,ar,madinat_zaranj,Madinat Zaranj,,186.0,186.0,,,True,802.0,Early Abbasid,Zaranj,A,region only
+near_east,1360,Gazira,36.0,42.0,2.0,Abbasid,ar,madinat_zaranj,Madinat Zaranj,,187.0,187.0,,,True,803.0,Early Abbasid,Zaranj,A,region only
+near_east,1361,Gazira,36.0,42.0,1.0,Abbasid,ar,madinat_zaranj,Madinat Zaranj,,189.0,189.0,,,True,805.0,Early Abbasid,Zaranj,A,region only
+near_east,1362,Gazira,36.0,42.0,2.0,Abbasid,ar,sijistan,Sijistan ,,170.0,170.0,,,True,787.0,Early Abbasid,Sijistan,A,region only
+near_east,1363,Gazira,36.0,42.0,1.0,Abbasid,ar,sijistan,Sijistan ,,171.0,171.0,,,True,787.0,Early Abbasid,Sijistan,A,region only
+near_east,1364,Gazira,36.0,42.0,1.0,Abbasid,ar,sijistan,Sijistan ,,178.0,178.0,,,True,794.0,Early Abbasid,Sijistan,A,region only
+near_east,1422,Gazira,36.0,42.0,2.0,Abbasid,ar,madinat_zaranj,Madinat Zarang ,,194.0,194.0,,,True,810.0,Early Abbasid,Zaranj,A,region only
+near_east,1525,Gazira,36.0,42.0,1.0,Umayyad,ar,sijistan,Sigistan ,,90.0,90.0,,,True,709.0,Umayyad,Sijistan,A,region only
+near_east,2030,al Raqqa,35.95283,39.00788,3.0,Abbasid,ar,sijistan,Sijistan,,90.0,90.0,,,True,709.0,Umayyad,Sijistan,A,town or site
+near_east,2031,al Raqqa,35.95283,39.00788,1.0,Abbasid,ar,sijistan,Sijistan,,130.0,130.0,,,True,748.0,Umayyad,Sijistan,A,town or site
+near_east,3006,Damascus,33.5102,36.29128,1.0,Umayyad,ar,zaranj,Zaranj,,102.0,102.0,,,True,721.0,Umayyad,Zaranj,A,town or site
+near_east,3017,Damascus,33.5102,36.29128,2.0,Umayyad,ar,sijistan,Sijistan,,91.0,91.0,,,True,710.0,Umayyad,Sijistan,A,town or site
+near_east,3018,Damascus,33.5102,36.29128,2.0,Umayyad,ar,sijistan,Sijistan,,92.0,92.0,,,True,711.0,Umayyad,Sijistan,A,town or site
+near_east,3019,Damascus,33.5102,36.29128,2.0,Umayyad,ar,sijistan,Sijistan,,93.0,93.0,,,True,712.0,Umayyad,Sijistan,A,town or site
+near_east,3191,Amuda I,37.10417,40.93,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,178.0,178.0,,,True,794.0,Early Abbasid,Zaranj,A,town or site
+near_east,4351,Volubilis,34.07342,-5.55509,1.0,Umayyad,ar,sijistan,Sigistan,,91.0,91.0,,,True,710.0,Umayyad,Sijistan,A,town or site
+near_east,4490,Ghodhlaniyya,35.0,38.0,1.0,Umayyad,ar,sijistan,Sijistan,,92.0,92.0,,,True,711.0,Umayyad,Sijistan,A,approximate
+near_east,4511,Ghodhlaniyya,35.0,38.0,1.0,Umayyad,ar,sijistan,Sijistan,,94.0,94.0,,,True,713.0,Umayyad,Sijistan,A,approximate
+near_east,4610,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,181.0,181.0,,,True,797.0,Early Abbasid,Zaranj,A,town or site
+near_east,5278,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,zaranj,M. Zaranj,,179.0,179.0,,,True,795.0,Early Abbasid,Zaranj,A,town or site
+near_east,5279,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,zaranj,M. Zaranj,,178.0,178.0,,,True,794.0,Early Abbasid,Zaranj,A,town or site
+near_east,5280,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,zaranj,M. Zaranj,,181.0,181.0,,,True,797.0,Early Abbasid,Zaranj,A,town or site
+near_east,5281,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,zaranj,M. Zaranj,,181.0,181.0,,,True,797.0,Early Abbasid,Zaranj,A,town or site
+near_east,5282,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,zaranj,M. Zaranj,,176.0,176.0,,,True,792.0,Early Abbasid,Zaranj,A,town or site
+near_east,5283,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,zaranj,M. Zaranj,,181.0,181.0,,,True,797.0,Early Abbasid,Zaranj,A,town or site
+near_east,5284,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,zaranj,M. Zaranj,,180.0,180.0,,,True,796.0,Early Abbasid,Zaranj,A,town or site
+near_east,5285,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,zaranj,M. Zaranj,,180.0,180.0,,,True,796.0,Early Abbasid,Zaranj,A,town or site
+near_east,5286,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,zaranj,M. Zaranj,,176.0,176.0,,,True,792.0,Early Abbasid,Zaranj,A,town or site
+near_east,5287,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,zaranj,M. Zaranj,,177.0,177.0,,,True,793.0,Early Abbasid,Zaranj,A,town or site
+near_east,5288,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,zaranj,M. Zaranj,,176.0,176.0,,,True,792.0,Early Abbasid,Zaranj,A,town or site
+near_east,5848,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,sijistan,Sijistan,,174.0,174.0,,,True,790.0,Early Abbasid,Sijistan,A,town or site
+near_east,5849,Al Yarubiyya,36.81138,42.06206,1.0,Umayyad,ar,sijistan,Sijistan,,93.0,93.0,,,True,712.0,Umayyad,Sijistan,A,town or site
+near_east,5850,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,sijistan,Sijistan,,171.0,171.0,,,True,787.0,Early Abbasid,Sijistan,A,town or site
+near_east,5851,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,sijistan,Sijistan,,166.0,166.0,,,True,783.0,Early Abbasid,Sijistan,A,town or site
+near_east,5852,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,sijistan,Sijistan,,170.0,170.0,,,True,787.0,Early Abbasid,Sijistan,A,town or site
+near_east,5853,Al Yarubiyya,36.81138,42.06206,1.0,Abbasid,ar,sijistan,Sijistan,,172.0,172.0,,,True,788.0,Early Abbasid,Sijistan,A,town or site
+near_east,5948,Al Yarubiyya,36.81138,42.06206,1.0,Umayyad,ar,zaranj,Zaranj,,102.0,102.0,,,True,721.0,Umayyad,Zaranj,A,town or site
+near_east,5959,Al Yarubiyya,36.81138,42.06206,1.0,Umayyad,ar,zaranj,,"mint: SK = Zaranj for Sasanian coins and probably for Arab-Sasanian coins as well. However, unclear, if that applies to Umayyad coins as well.",80.0,80.0,,,True,699.0,Umayyad,Zaranj,B,town or site
+near_east,6455,Qamishliyyah,37.05215,41.23142,1.0,Umayyad,ar,sijistan,Sigistan,,93.0,93.0,,,True,712.0,Umayyad,Sijistan,A,town or site
+near_east,6456,Qamishliyyah,37.05215,41.23142,1.0,Umayyad,ar,sijistan,Sigistan,,94.0,94.0,,,True,713.0,Umayyad,Sijistan,A,town or site
+near_east,7928,Umm Hajarah,36.19527,41.07405,1.0,Abbasid,ar,sijistan,Sijistan,,170.0,170.0,,,True,787.0,Early Abbasid,Sijistan,A,town or site
+near_east,7929,Umm Hajarah,36.19527,41.07405,1.0,Abbasid,ar,sijistan,Sijistan,,173.0,173.0,,,True,789.0,Early Abbasid,Sijistan,A,town or site
+near_east,7968,Iran 1970,32.0,53.0,1.0,Abbasid,ar,zaranj,Zaranj,,,,,,False,,Undated,Zaranj,A,country only
+near_east,7969,Iran 1970,32.0,53.0,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,189.0,189.0,,,True,805.0,Early Abbasid,Zaranj,A,country only
+near_east,9012,Buseyra,35.15618,40.42716,2.0,Saffarid,ar,sijistan,Sidjistan,,305.0,305.0,,,True,917.0,Revival,Sijistan,A,town or site
+near_east,9013,Buseyra,35.15618,40.42716,1.0,Saffarid,ar,sijistan,Sidjistan,,306.0,306.0,,,True,918.0,Revival,Sijistan,A,town or site
+near_east,9014,Buseyra,35.15618,40.42716,4.0,Saffarid,ar,sijistan,Sidjistan,,307.0,307.0,,,True,919.0,Revival,Sijistan,A,town or site
+near_east,9015,Buseyra,35.15618,40.42716,1.0,Saffarid,ar,sijistan,Sidjistan,,311.0,311.0,,,True,923.0,Revival,Sijistan,A,town or site
+near_east,9734,Isfahan,32.65246,51.67462,1.0,Saffarids and rebels in Sistan,ar,zaranj,Madinah Zaranj,,295.0,295.0,,,True,908.0,Revival,Zaranj,A,town or site
+near_east,9739,Isfahan,32.65246,51.67462,3.0,Saffarids and rebels in Sistan,ar,sijistan,Sijistan,,307.0,307.0,,,True,919.0,Revival,Sijistan,A,town or site
+near_east,9740,Isfahan,32.65246,51.67462,1.0,Saffarids and rebels in Sistan,ar,sijistan,Sijistan,,310.0,310.0,,,True,922.0,Revival,Sijistan,A,town or site
+near_east,9741,Isfahan,32.65246,51.67462,1.0,Saffarids and rebels in Sistan,ar,sijistan,Sijistan,,311.0,311.0,,,True,923.0,Revival,Sijistan,A,town or site
+near_east,9742,Isfahan,32.65246,51.67462,1.0,Saffarids and rebels in Sistan,ar,sijistan,Sijistan,,318.0,318.0,,,True,930.0,Revival,Sijistan,A,town or site
+near_east,9743,Isfahan,32.65246,51.67462,1.0,Saffarids and rebels in Sistan,ar,sijistan,Sijistan,,321.0,321.0,,,True,933.0,Revival,Sijistan,A,town or site
+near_east,9992,Afghanistan,33.0,66.0,1.0,Umayyad,ar,sijistan,Sijistan,,91.0,91.0,,,True,710.0,Umayyad,Sijistan,A,country only
+near_east,9993,Afghanistan,33.0,66.0,1.0,Umayyad,ar,sijistan,Sijistan,,93.0,93.0,,,True,712.0,Umayyad,Sijistan,A,country only
+near_east,9994,Afghanistan,33.0,66.0,1.0,Umayyad,ar,sijistan,Sijistan,,98.0,98.0,,,True,717.0,Umayyad,Sijistan,A,country only
+near_east,11410,Fez,34.03313,-5.00028,1.0,Umayyad,ar,sijistan,Sijistan,,100.0,100.0,,,True,719.0,Umayyad,Sijistan,A,town or site
+near_east,12772,Afak,32.0643,45.24743,1.0,Abbasid,ar,sijistan,Sijistan,,300.0,309.0,,,True,921.0,Revival,Sijistan,A,town or site
+near_east,12773,Afak,32.0643,45.24743,1.0,Abbasid,ar,sijistan,Sijistan,,304.0,304.0,,,True,917.0,Revival,Sijistan,A,town or site
+near_east,12774,Afak,32.0643,45.24743,1.0,Saffarid usurper,ar,sijistan,Sijistan,,305.0,305.0,,,True,917.0,Revival,Sijistan,A,town or site
+near_east,12775,Afak,32.0643,45.24743,1.0,Saffarid usurper,ar,sijistan,Sijistan,,305.0,305.0,,,True,917.0,Revival,Sijistan,A,town or site
+near_east,12776,Afak,32.0643,45.24743,1.0,Saffarid usurper,ar,sijistan,Sijistan,,305.0,305.0,,,True,917.0,Revival,Sijistan,A,town or site
+near_east,12777,Afak,32.0643,45.24743,1.0,Saffarid usurper,ar,sijistan,Sijistan,,305.0,305.0,,,True,917.0,Revival,Sijistan,A,town or site
+near_east,12778,Afak,32.0643,45.24743,1.0,Saffarid usurper,ar,sijistan,Sijistan,,306.0,306.0,,,True,918.0,Revival,Sijistan,A,town or site
+near_east,12779,Afak,32.0643,45.24743,1.0,Saffarid usurper,ar,sijistan,Sijistan,,306.0,306.0,,,True,918.0,Revival,Sijistan,A,town or site
+near_east,12780,Afak,32.0643,45.24743,1.0,Saffarid usurper,ar,sijistan,Sijistan,,306.0,306.0,,,True,918.0,Revival,Sijistan,A,town or site
+near_east,12781,Afak,32.0643,45.24743,1.0,Saffarid usurper,ar,sijistan,Sijistan,,307.0,307.0,,,True,919.0,Revival,Sijistan,A,town or site
+near_east,12782,Afak,32.0643,45.24743,1.0,Saffarid usurper,ar,sijistan,Sijistan,,307.0,307.0,,,True,919.0,Revival,Sijistan,A,town or site
+near_east,12783,Afak,32.0643,45.24743,1.0,Saffarid usurper,ar,sijistan,Sijistan,,307.0,307.0,,,True,919.0,Revival,Sijistan,A,town or site
+near_east,12784,Afak,32.0643,45.24743,1.0,Saffarid usurper,ar,sijistan,Sijistan,,307.0,307.0,,,True,919.0,Revival,Sijistan,A,town or site
+near_east,12785,Afak,32.0643,45.24743,1.0,Abbasid,ar,sijistan,Sijistan,,309.0,309.0,,,True,921.0,Revival,Sijistan,A,town or site
+near_east,12786,Afak,32.0643,45.24743,1.0,Saffarid rebel,ar,sijistan,Sijistan,,310.0,310.0,,,True,922.0,Revival,Sijistan,A,town or site
+near_east,12787,Afak,32.0643,45.24743,1.0,Saffarid,ar,sijistan,Sijistan,,311.0,311.0,,,True,923.0,Revival,Sijistan,A,town or site
+near_east,12788,Afak,32.0643,45.24743,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,180.0,180.0,,,True,796.0,Early Abbasid,Zaranj,A,town or site
+near_east,12789,Afak,32.0643,45.24743,1.0,Abbasid,ar,zaranj,Zaranj,,296.0,296.0,,,True,909.0,Revival,Zaranj,A,town or site
+near_east,12790,Afak,32.0643,45.24743,1.0,Abbasid,ar,zaranj,Zaranj,,301.0,301.0,,,True,914.0,Revival,Zaranj,A,town or site
+near_east,13511,Denizbaji,37.13872,38.38975,2.0,Umayyad,ar,sijistan,Sijistan,,90.0,90.0,,,True,709.0,Umayyad,Sijistan,A,town or site
+near_east,13512,Denizbaji,37.13872,38.38975,1.0,Umayyad,ar,sijistan,Sijistan,,94.0,94.0,,,True,713.0,Umayyad,Sijistan,A,town or site
+near_east,13513,Denizbaji,37.13872,38.38975,1.0,Umayyad,ar,sijistan,Sijistan,,95.0,95.0,,,True,714.0,Umayyad,Sijistan,A,town or site
+near_east,13799,Denizbaji,37.13872,38.38975,2.0,Abbasid,ar,zaranj,Madinat Zaranj,,166.0,166.0,,,True,783.0,Early Abbasid,Zaranj,A,town or site
+near_east,13937,Denizbaji,37.13872,38.38975,2.0,Abbasid,ar,sijistan,Sijistan,,170.0,170.0,,,True,787.0,Early Abbasid,Sijistan,A,town or site
+near_east,13938,Denizbaji,37.13872,38.38975,1.0,Abbasid,ar,sijistan,Sijistan,,171.0,171.0,,,True,787.0,Early Abbasid,Sijistan,A,town or site
+near_east,13939,Denizbaji,37.13872,38.38975,1.0,Abbasid,ar,sijistan,Sijistan,,172.0,172.0,,,True,788.0,Early Abbasid,Sijistan,A,town or site
+near_east,13940,Denizbaji,37.13872,38.38975,3.0,Abbasid,ar,sijistan,Sijistan,,172.0,172.0,,,True,788.0,Early Abbasid,Sijistan,A,town or site
+near_east,13941,Denizbaji,37.13872,38.38975,1.0,Abbasid,ar,sijistan,Sijistan,,173.0,173.0,,,True,789.0,Early Abbasid,Sijistan,A,town or site
+near_east,13942,Denizbaji,37.13872,38.38975,1.0,Abbasid,ar,sijistan,Sijistan,,174.0,174.0,,,True,790.0,Early Abbasid,Sijistan,A,town or site
+near_east,13943,Denizbaji,37.13872,38.38975,1.0,Abbasid,ar,sijistan,Sijistan,,190.0,190.0,,,True,806.0,Early Abbasid,Sijistan,A,town or site
+near_east,13949,Denizbaji,37.13872,38.38975,1.0,Abbasid,ar,zaranj,Zaranj,,176.0,176.0,,,True,792.0,Early Abbasid,Zaranj,A,town or site
+near_east,13950,Denizbaji,37.13872,38.38975,1.0,Abbasid,ar,zaranj,Zaranj,,178.0,178.0,,,True,794.0,Early Abbasid,Zaranj,A,town or site
+near_east,13951,Denizbaji,37.13872,38.38975,3.0,Abbasid,ar,zaranj,Zaranj,,179.0,179.0,,,True,795.0,Early Abbasid,Zaranj,A,town or site
+near_east,13952,Denizbaji,37.13872,38.38975,3.0,Abbasid,ar,zaranj,Zaranj,,180.0,180.0,,,True,796.0,Early Abbasid,Zaranj,A,town or site
+near_east,13953,Denizbaji,37.13872,38.38975,2.0,Abbasid,ar,zaranj,Zaranj,,181.0,181.0,,,True,797.0,Early Abbasid,Zaranj,A,town or site
+near_east,13954,Denizbaji,37.13872,38.38975,1.0,Abbasid,ar,zaranj,Zaranj,,181.0,181.0,,,True,797.0,Early Abbasid,Zaranj,A,town or site
+near_east,13955,Denizbaji,37.13872,38.38975,1.0,Abbasid,ar,zaranj,Zaranj,,181.0,181.0,,,True,797.0,Early Abbasid,Zaranj,A,town or site
+near_east,13956,Denizbaji,37.13872,38.38975,1.0,Abbasid,ar,zaranj,Zaranj,,181.0,181.0,,,True,797.0,Early Abbasid,Zaranj,A,town or site
+near_east,13957,Denizbaji,37.13872,38.38975,1.0,Abbasid,ar,zaranj,Zaranj,,181.0,181.0,,,True,797.0,Early Abbasid,Zaranj,A,town or site
+near_east,14032,Jerash,32.28082,35.89929,1.0,Umayyad,ar,sijistan,Sijistan,,86.0,96.0,,,True,715.0,Umayyad,Sijistan,A,town or site
+near_east,14827,Marw,37.59378,61.83031,1.0,Abbasid,ar,sijistan,Sijistan,,172.0,172.0,,,True,788.0,Early Abbasid,Sijistan,A,town or site
+near_east,14828,Marw,37.59378,61.83031,1.0,Abbasid,ar,sijistan,Sijistan,,191.0,191.0,,,True,807.0,Early Abbasid,Sijistan,A,town or site
+near_east,14829,Marw,37.59378,61.83031,1.0,Abbasid,ar,sijistan,Sijistan,,191.0,191.0,,,True,807.0,Early Abbasid,Sijistan,A,town or site
+near_east,14833,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,178.0,178.0,,,True,794.0,Early Abbasid,Zaranj,A,town or site
+near_east,14834,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,178.0,178.0,,,True,794.0,Early Abbasid,Zaranj,A,town or site
+near_east,14835,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,179.0,179.0,,,True,795.0,Early Abbasid,Zaranj,A,town or site
+near_east,14836,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,179.0,179.0,,,True,795.0,Early Abbasid,Zaranj,A,town or site
+near_east,14837,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,180.0,180.0,,,True,796.0,Early Abbasid,Zaranj,A,town or site
+near_east,14838,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,180.0,180.0,,,True,796.0,Early Abbasid,Zaranj,A,town or site
+near_east,14839,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,180.0,180.0,,,True,796.0,Early Abbasid,Zaranj,A,town or site
+near_east,14840,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,181.0,181.0,,,True,797.0,Early Abbasid,Zaranj,A,town or site
+near_east,14841,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,"weight: ""1.56?""",181.0,191.0,,,True,807.0,Early Abbasid,Zaranj,A,town or site
+near_east,14842,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,182.0,182.0,,,True,798.0,Early Abbasid,Zaranj,A,town or site
+near_east,14843,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,182.0,182.0,,,True,798.0,Early Abbasid,Zaranj,A,town or site
+near_east,14844,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,183.0,183.0,,,True,799.0,Early Abbasid,Zaranj,A,town or site
+near_east,14845,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,183.0,183.0,,,True,799.0,Early Abbasid,Zaranj,A,town or site
+near_east,14846,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,183.0,183.0,,,True,799.0,Early Abbasid,Zaranj,A,town or site
+near_east,14847,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,183.0,183.0,,,True,799.0,Early Abbasid,Zaranj,A,town or site
+near_east,14848,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,183.0,183.0,,,True,799.0,Early Abbasid,Zaranj,A,town or site
+near_east,14849,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,183.0,183.0,,,True,799.0,Early Abbasid,Zaranj,A,town or site
+near_east,14850,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,184.0,184.0,,,True,800.0,Early Abbasid,Zaranj,A,town or site
+near_east,14851,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,184.0,184.0,,,True,800.0,Early Abbasid,Zaranj,A,town or site
+near_east,14852,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,184.0,184.0,,,True,800.0,Early Abbasid,Zaranj,A,town or site
+near_east,14853,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,185.0,185.0,,,True,801.0,Early Abbasid,Zaranj,A,town or site
+near_east,14854,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,185.0,185.0,,,True,801.0,Early Abbasid,Zaranj,A,town or site
+near_east,14855,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,185.0,185.0,,,True,801.0,Early Abbasid,Zaranj,A,town or site
+near_east,14856,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,185.0,185.0,,,True,801.0,Early Abbasid,Zaranj,A,town or site
+near_east,14857,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,186.0,186.0,,,True,802.0,Early Abbasid,Zaranj,A,town or site
+near_east,14858,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,186.0,186.0,,,True,802.0,Early Abbasid,Zaranj,A,town or site
+near_east,14859,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,186.0,186.0,,,True,802.0,Early Abbasid,Zaranj,A,town or site
+near_east,14860,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,186.0,189.0,,,True,805.0,Early Abbasid,Zaranj,A,town or site
+near_east,14861,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,187.0,187.0,,,True,803.0,Early Abbasid,Zaranj,A,town or site
+near_east,14862,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,187.0,187.0,,,True,803.0,Early Abbasid,Zaranj,A,town or site
+near_east,14863,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,187.0,187.0,,,True,803.0,Early Abbasid,Zaranj,A,town or site
+near_east,14864,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,188.0,188.0,,,True,804.0,Early Abbasid,Zaranj,A,town or site
+near_east,14865,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,188.0,188.0,,,True,804.0,Early Abbasid,Zaranj,A,town or site
+near_east,14866,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,188.0,188.0,,,True,804.0,Early Abbasid,Zaranj,A,town or site
+near_east,14867,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,188.0,188.0,,,True,804.0,Early Abbasid,Zaranj,A,town or site
+near_east,14868,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,189.0,189.0,,,True,805.0,Early Abbasid,Zaranj,A,town or site
+near_east,14869,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,189.0,189.0,,,True,805.0,Early Abbasid,Zaranj,A,town or site
+near_east,14870,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,180.0,189.0,,,True,805.0,Early Abbasid,Zaranj,A,town or site
+near_east,14871,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,190.0,190.0,,,True,806.0,Early Abbasid,Zaranj,A,town or site
+near_east,14872,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,190.0,190.0,,,True,806.0,Early Abbasid,Zaranj,A,town or site
+near_east,14873,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,190.0,190.0,,,True,806.0,Early Abbasid,Zaranj,A,town or site
+near_east,14874,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,190.0,190.0,,,True,806.0,Early Abbasid,Zaranj,A,town or site
+near_east,14875,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,190.0,190.0,,,True,806.0,Early Abbasid,Zaranj,A,town or site
+near_east,14876,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,190.0,190.0,,,True,806.0,Early Abbasid,Zaranj,A,town or site
+near_east,14877,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,190.0,190.0,,,True,806.0,Early Abbasid,Zaranj,A,town or site
+near_east,14878,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,190.0,190.0,,,True,806.0,Early Abbasid,Zaranj,A,town or site
+near_east,14879,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,190.0,190.0,,,True,806.0,Early Abbasid,Zaranj,A,town or site
+near_east,14880,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,190.0,190.0,,,True,806.0,Early Abbasid,Zaranj,A,town or site
+near_east,14881,Marw,37.59378,61.83031,1.0,Abbasid,ar,zaranj,Madinat Zaranj,,193.0,193.0,,,True,809.0,Early Abbasid,Zaranj,A,town or site
+spain,45,carmona,37.471389,-5.646111,1.0,Umayyad,ar,sijistan,Siyistan,,90.0,90.0,708.0,709.0,True,709.0,Umayyad,Sijistan,A,town or site
+spain,930,baena,37.616834,-4.323735,1.0,Umayyad,ar,sijistan,siyistan,,90.0,90.0,708.0,709.0,True,709.0,Umayyad,Sijistan,A,town or site
+wariq,,Roma 3. Lilla Väller,57.5,18.45,1.0,,ar,,,,192.0,192.0,,,True,808.0,Early Abbasid,Zaranj,A,island only
+lloyd,,Tänglings,57.5,18.45,1.0,,ar,,,Tänglings 24,294.0,294.0,,,True,907.0,Revival,Zaranj,A,island only
+lloyd,,Tuer II,57.5,18.45,1.0,,ar,,,Tuer II 16,295.0,295.0,,,True,908.0,Revival,Zaranj,A,island only
+lloyd,,Övide I,57.5,18.45,1.0,,ar,,,Övide I 58,298.0,298.0,,,True,911.0,Revival,Zaranj,A,island only
+lloyd,,Tjängvide,57.5,18.45,1.0,,ar,,,Tjengvide 11,318.0,318.0,,,True,930.0,Revival,Sijistan,A,island only
+lloyd,,Fölhagen,57.5,18.45,1.0,,ar,,,Fölhagen 129,319.0,319.0,,,True,931.0,Revival,Sijistan,A,island only
